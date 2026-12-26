@@ -1,0 +1,31 @@
+{
+  "name": "linshui-campus-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "unpack": "node tools/unpack.mjs",
+    "build": "node tools/unpack.mjs && node tools/build.mjs",
+    "pages": "npm run build && node tools/pages.mjs",
+    "portable": "npm run build && node tools/portable.mjs",
+    "test": "npm run portable && node tests/smoke.mjs",
+    "test:scene": "node tools/unpack.mjs && node tests/sky.mjs && node tests/grove.mjs && node tests/walk.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "playwright-core": "1.66.0"
+  },
+  "description": "邻中一日 · 四川省邻水中学老校区浏览器漫游",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/l1280776919/Linshui-Campus-Web.git"
+  },
+  "homepage": "https://l1280776919.github.io/Linshui-Campus-Web/",
+  "engines": {
+    "node": ">=22"
+  }
+}

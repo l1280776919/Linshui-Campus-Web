@@ -12,4 +12,4 @@ docs/packs/** binary linguist-generated
 docs/campus.js -diff linguist-generated
 credits/** -text
 docs/credits/** -text
-type.css -text
+type.css -text whitespace=cr-at-eol

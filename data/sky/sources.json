@@ -1,0 +1,93 @@
+{
+  "source": "Rework/survey/climate/environment.py and CampusClimate",
+  "license_url": "https://polyhaven.com/license",
+  "encoded_radiance": "log2(1 + 8 * radiance) / 6",
+  "assets": [
+    {
+      "asset": "roofs.bin",
+      "size": 168215,
+      "sha256": "41d7a876e5e91562e3fe70d39642c6fe54b4cf5ae63d2bc4e1aed36dc6baf2e3",
+      "source": "Rework/Campus/Content/Climate/Data/Roofs.bin",
+      "source_sha256": "bee800afe156942a3fc848024014565bcff29ca516b147fe33cd7dc489b07725",
+      "width": 2048,
+      "height": 2048,
+      "origin_m": [
+        -280,
+        -200
+      ],
+      "step_m": 0.25,
+      "empty_cm": -32768,
+      "encoding": "zlib signed little-endian int16 centimetres",
+      "landmarks": 31
+    },
+    {
+      "asset": "sea.bin",
+      "size": 1273861,
+      "sha256": "5ff455db92b6b2893117ec14a663ec5cee1f657fc8770aad1613cb5e15dc8f30",
+      "source": "Rework/assets/weather-sky/LS_CloudBank.png",
+      "source_sha256": "91054e0998fdbdb945a7a277fc523708eba0ede9345ec2cfe8b7e3041ea98952",
+      "dimensions": [
+        126,
+        126,
+        32
+      ],
+      "footprint_m": [
+        1490,
+        1490,
+        288
+      ],
+      "top_m": -34,
+      "channels": [
+        "density",
+        "outward x",
+        "outward y",
+        "sky transmittance"
+      ],
+      "encoding": "LSV1 + width,height,depth uint16 LE + zlib RGBA8"
+    },
+    {
+      "asset": "fair.webp",
+      "size": 234064,
+      "sha256": "331668c8232818d566e7aeed98e811ac7854760feedf7b76df0f8ecc0a3faf11",
+      "width": 4096,
+      "height": 1024,
+      "angle_from_zenith": 90,
+      "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "license": "CC0-1.0",
+      "source_sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88"
+    },
+    {
+      "asset": "grey.webp",
+      "size": 31430,
+      "sha256": "6b8871ee2216a525b79a9e1c6c1bef6de473acf2f03a4fc6777c3e560c3ebf7b",
+      "width": 2048,
+      "height": 512,
+      "angle_from_zenith": 90,
+      "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+      "license": "CC0-1.0",
+      "source_sha256": "77ade807bd208195073a51b970dea574fa70cd80cf666aeedf5cd416ab5c8abd"
+    },
+    {
+      "asset": "dusk.webp",
+      "size": 48634,
+      "sha256": "e9c14f132e51b9324a61acd7705e9019a2f95365aa2aed0b2ede006f7d119933",
+      "width": 3072,
+      "height": 768,
+      "angle_from_zenith": 90,
+      "source": "https://polyhaven.com/a/qwantani_dusk_2_puresky",
+      "license": "CC0-1.0",
+      "source_sha256": "dbe5f750e4753f51ef8d178553318ad8550035cac0ce5cfab058e76cf8f021d2"
+    },
+    {
+      "asset": "front.webp",
+      "size": 22660,
+      "sha256": "c7a5604c8425ee28e5cadeef843af0cdaa897e9b1d894ffac2b0e527b417e9eb",
+      "width": 2048,
+      "height": 375,
+      "angle_from_zenith": 66,
+      "source": "https://polyhaven.com/a/seal_point_rocks",
+      "license": "CC0-1.0",
+      "source_sha256": "a6ad0a8bc884a9d4700164f6ea68f6f0fab445ac86b4bbe4cad6ca23fc3909d4"
+    }
+  ]
+}

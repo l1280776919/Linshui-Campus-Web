@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#142728">
+<meta name="referrer" content="no-referrer">
+<title>邻中一日 · 四川省邻水中学老校区</title>
+<link rel="icon" href="seal.svg">
+<link rel="stylesheet" href="type.css">
+<link rel="stylesheet" href="screen.css">
+<script defer src="campus.js"></script>
+</head>
+<body class="boot" data-mode="orbit">
+<main id="campus" aria-label="四川省邻水中学老校区三维漫游">
+  <canvas id="view" tabindex="0" aria-label="三维校园。拖动查看，滚轮缩放，按 M 选择地点，按 T 调整时间与天气。"></canvas>
+  <div id="visor" aria-hidden="true"></div>
+  <div id="veil" aria-hidden="true"></div>
+  <div id="controls">
+    <header class="top">
+      <button class="nameplate" data-do="home" title="回到校园全景" aria-label="邻中一日，回到校园全景">
+        <img alt="" src="seal.svg">
+        <span><b>邻中一日</b><small>四川省邻水中学 · 老校区</small></span>
+      </button>
+      <div class="utilities">
+        <button id="climate" data-do="climate" aria-controls="climatePanel" aria-expanded="false" title="时间与天气  T" class="dark">
+          <i class="ph ph-sun" id="weatherIcon"></i><span id="typeName">晴天</span><span class="vline"></span>
+          <time id="clock">09:45</time><i class="ph ph-caret-down sm"></i>
+        </button>
+        <div class="dark utilityBar">
+          <button id="audio" data-do="audio" aria-label="环境声" title="开启环境声  B" aria-pressed="false"><i class="ph ph-speaker-slash"></i></button>
+          <button data-do="camera" class="snap" aria-label="保存无界面照片" title="保存无界面照片  C"><i class="ph ph-camera"></i></button>
+          <button data-do="hide" class="focus" aria-label="隐藏界面" title="隐藏界面  H"><i class="ph ph-eye-slash"></i></button>
+          <span class="vline"></span>
+          <button id="settings" data-do="settings" title="设置与操作  ?" aria-label="设置与操作" aria-controls="settingsPanel" aria-expanded="false"><i class="ph ph-sliders-horizontal"></i></button>
+          <button data-do="fullscreen" class="screen" title="全屏  F" aria-label="全屏"><i class="ph ph-corners-out"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <div class="bottom">
+      <div class="entryTools">
+        <button data-do="places" id="places" aria-controls="placesPanel" aria-expanded="false" title="校园导览  M" class="paper">
+          <i class="ph ph-map-trifold"></i><span>校园导览</span><i class="ph ph-caret-up sm"></i>
+        </button>
+        <button data-do="classroom" id="classroom" title="走进启文楼三层教室"><i class="ph ph-chalkboard-teacher"></i>进教室<i class="ph ph-arrow-up-right sm"></i></button>
+        <button data-do="reset" id="location" title="重新回到这个起点"><i class="ph ph-map-pin"></i><span id="address"></span></button>
+      </div>
+      <nav class="dark modes" aria-label="漫游方式">
+        <button data-mode="orbit" aria-pressed="true" title="环绕全景  1"><i class="ph ph-globe-hemisphere-east"></i>全景</button>
+        <button data-mode="walk" aria-pressed="false" title="落地步行  2"><i class="ph ph-person-simple-walk"></i>步行</button>
+        <button data-mode="fly" aria-pressed="false" title="自由飞行  3"><i class="ph ph-paper-plane-tilt"></i>飞行</button>
+        <span class="vline"></span>
+        <button data-do="reset" class="restore" title="重置视角  R" aria-label="重置视角"><i class="ph ph-arrow-counter-clockwise"></i></button>
+      </nav>
+      <div class="touchActions">
+        <button data-do="up" id="ascend" class="dark" title="跳跃或上升" aria-label="跳跃或上升"><i class="ph ph-arrow-up"></i></button>
+        <button data-do="down" id="descend" class="dark" aria-label="下降"><i class="ph ph-arrow-down"></i></button>
+      </div>
+      <button class="shortcuts" data-do="settings" title="查看快捷键"><i class="ph ph-mouse"></i><span id="how">拖动旋转　滚轮缩放</span><i class="ph ph-question"></i></button>
+    </div>
+    <div id="joystick" aria-label="移动摇杆"><span></span></div>
+    <div id="orient" aria-hidden="true"><span id="bearing"><b>北</b></span></div>
+    <div id="toast" role="status"></div>
+    <div id="stream" hidden>载入近景<span></span></div>
+  </div>
+
+  <button id="restoreUI" data-do="hide" class="dark" title="显示界面" aria-label="显示界面"><i class="ph ph-eye"></i></button>
+  <div id="target" aria-hidden="true"></div>
+  <div id="backdrop" hidden></div>
+  <section class="panel" id="placesPanel" aria-label="校园导览" hidden>
+    <div class="panelTop"><div><h2>校园导览</h2><small>20 处步行起点</small></div><button data-do="close" aria-label="关闭导览"><i class="ph ph-x"></i></button></div>
+    <div class="tabs" id="areas" role="group" aria-label="按区域筛选">
+      <button data-area="all" aria-pressed="true">全部</button>
+      <button data-area="study" aria-pressed="false">教学楼</button>
+      <button data-area="path" aria-pressed="false">校园小路</button>
+      <button data-area="life" aria-pressed="false">运动与生活</button>
+    </div>
+    <div id="destinations"></div>
+  </section>
+
+  <section class="panel" id="climatePanel" aria-label="时间与天气" hidden>
+    <div class="panelTop"><h2>时间与天气</h2><button data-do="close" aria-label="关闭天气面板"><i class="ph ph-x"></i></button></div>
+    <div class="dial">
+      <button data-do="pause" id="pause" title="暂停时钟  P" aria-label="暂停时钟"><i class="ph ph-pause"></i></button>
+      <time id="timeBig">09:45</time>
+      <div class="tabs" id="rates" role="group" aria-label="时钟速度">
+        <button data-rate="1">1×</button><button data-rate="30" aria-pressed="true">30×</button><button data-rate="120">120×</button><button data-rate="600">600×</button>
+      </div>
+    </div>
+    <input type="range" min="0" max="1439" step="1" value="585" id="timeSlider" aria-label="一天中的时间">
+    <div id="moment"><button data-min="0">00</button><button data-min="360">06</button><button data-min="720">12</button><button data-min="1080">18</button><button data-min="1439">24</button></div>
+    <div class="switchLine"><h3>天气</h3><button data-do="auto" role="switch" id="auto" aria-checked="false">自动变天<span></span></button></div>
+    <div class="weather" id="weathers"></div>
+    <p id="forecast" hidden>上午转阴，午后有雨，14:30 进入暴雨，傍晚放晴。</p>
+  </section>
+
+  <section class="panel" id="settingsPanel" aria-label="设置与操作" hidden>
+    <div class="panelTop"><h2>设置与操作</h2><button data-do="close" aria-label="关闭设置"><i class="ph ph-x"></i></button></div>
+    <div class="scroll">
+      <div class="switchLine"><h3>画面质量</h3><div class="tabs" role="group" aria-label="画面质量"><button data-quality="low">流畅</button><button data-quality="high">高清</button></div></div>
+      <p>切换画质会重新载入场景，保留所在位置与天气。</p>
+      <div class="aux">
+        <button data-do="camera"><i class="ph ph-camera"></i>保存照片</button>
+        <button data-do="hide"><i class="ph ph-eye-slash"></i>隐藏界面</button>
+        <button data-do="fullscreen" class="screen"><i class="ph ph-corners-out"></i>全屏</button>
+      </div>
+      <h3>漫游操作</h3>
+      <div class="hints desktop">
+        <p><span>地图全景</span>拖动旋转，右键平移，滚轮缩放</p>
+        <p><span>步行与飞行</span>拖动环顾，双击画面锁定鼠标</p>
+        <p><span>移动 / 加速</span><span><kbd>W A S D</kbd>　<kbd>Shift</kbd></span></p>
+        <p><span>跳跃 / 飞行升降</span><span><kbd>空格</kbd>　<kbd>E</kbd> <kbd>Q</kbd></span></p>
+        <p><span>全景 / 步行 / 飞行</span><span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></span></p>
+        <p><span>地点 / 重置视角</span><span><kbd>M</kbd> <kbd>R</kbd></span></p>
+        <p><span>时间面板 / 暂停时钟</span><span><kbd>T</kbd> <kbd>P</kbd></span></p>
+        <p><span>天气切换 / 自动变天</span><span><kbd>Y</kbd> <kbd>U</kbd></span></p>
+        <p><span>后退 / 前进半小时</span><span><kbd>[</kbd> <kbd>]</kbd></span></p>
+        <p><span>拍照 / 隐藏界面 / 全屏</span><span><kbd>C</kbd> <kbd>H</kbd> <kbd>F</kbd></span></p>
+        <p><span>退出锁定或收起面板</span><kbd>Esc</kbd></p>
+      </div>
+      <div class="hints mobile">
+        <p>单指拖动环顾，双指捏合缩放全景。</p>
+        <p>步行或飞行时，左侧摇杆移动，右侧拖动转向。用箭头跳跃或升降。</p>
+      </div>
+      <a href="credits/index.html" target="_blank" rel="noopener">制作说明与素材署名<i class="ph ph-arrow-up-right"></i></a>
+    </div>
+  </section>
+
+  <div id="loading">
+    <div class="signature"><img alt="" src="seal.svg"><span>邻中一日</span></div>
+    <div class="loadMeter"><span id="progress"></span></div>
+    <div class="loadText"><span id="task">正在载入校园</span><b id="percent">0%</b></div>
+    <p id="failure" hidden></p>
+    <div id="retry" hidden><button data-do="retry">重新载入</button><button data-quality="low">使用流畅画质</button></div>
+  </div>
+  <noscript>请开启浏览器的 JavaScript 和硬件加速后打开校园。</noscript>
+</main>
+</body>
+</html>

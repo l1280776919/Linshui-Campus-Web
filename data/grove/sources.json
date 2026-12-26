@@ -1,0 +1,113 @@
+{
+  "source": "Campus placements, hedges, borders and garden meshes from Studio, Grove and Rework.",
+  "process": "tools/grove.py and tools/grove_bake.mjs. Simplified stems, sampled leaf clusters, selected groundcover variants and two atlas sizes.",
+  "third_party_sources": [
+    {
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "models": [
+        "https://polyhaven.com/a/fern_02",
+        "https://polyhaven.com/a/flower_gazania",
+        "https://polyhaven.com/a/grass_bermuda_01",
+        "https://polyhaven.com/a/grass_medium_02",
+        "https://polyhaven.com/a/island_tree_01",
+        "https://polyhaven.com/a/island_tree_02",
+        "https://polyhaven.com/a/jacaranda_tree",
+        "https://polyhaven.com/a/periwinkle_plant",
+        "https://polyhaven.com/a/rock_moss_set_01",
+        "https://polyhaven.com/a/shrub_02",
+        "https://polyhaven.com/a/shrub_03",
+        "https://polyhaven.com/a/shrub_04",
+        "https://polyhaven.com/a/tree_small_02",
+        "https://polyhaven.com/a/weed_plant_02"
+      ]
+    },
+    {
+      "provider": "BlenderKit",
+      "title": "Ahorn tree",
+      "author": "Blendkit Community",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "model": "https://www.blenderkit.com/api/v1/assets/608b63e1-a9c0-411a-b2ef-530c68016529/",
+      "source_sha256": "5315cf7f1c7030e89aa1b71bb408d8e5c84d460a7a49ba61e8d7287f5e99eb7c"
+    }
+  ],
+  "assets": [
+    {
+      "asset": "beds-s.webp",
+      "size": 345128,
+      "sha256": "53f29896dc1fe394f938d1a6fc881d3cbd44c0aea3c3d38ef0924aa63adfe98e"
+    },
+    {
+      "asset": "beds.bin",
+      "size": 1429604,
+      "sha256": "8cbfee62f7a190dca8e5da0b9b80dc44b50a356670d1b69d034a52b9b7b2fc4c"
+    },
+    {
+      "asset": "beds.webp",
+      "size": 843304,
+      "sha256": "3ad49e73e1e1151320b9e633a524b5f52e783c5bc7cc6b9f4fd2c764484f73ad"
+    },
+    {
+      "asset": "Crown-s.webp",
+      "size": 329114,
+      "sha256": "00cddbc948b95ddcd0be47cb415d07c7d31e3c14e9a388e4e67de3abac386443"
+    },
+    {
+      "asset": "Crown.webp",
+      "size": 948814,
+      "sha256": "04305d7ee46949c4627e9af5ac10b4eff20c41df07e41a2494eca43f95535aa9"
+    },
+    {
+      "asset": "Elm0-s.webp",
+      "size": 319024,
+      "sha256": "deb965ca19a52950ac41c919db6df2cf883dc5d8e2c316f5f5e4146f90a81abe"
+    },
+    {
+      "asset": "Elm0.webp",
+      "size": 868468,
+      "sha256": "808ed909e838e1f9563262d8868da2ddead099a786f304bd06f443b9b10609a8"
+    },
+    {
+      "asset": "lawn.bin",
+      "size": 818158,
+      "sha256": "c7394e68419e688ec0bae80617b88637aec57c1918fa3b8312ccebf9c03067b6"
+    },
+    {
+      "asset": "Maple-s.webp",
+      "size": 358554,
+      "sha256": "0be3a906e1f6131e4f9ea11b7c6b6132dc3c96baccbbdb9ae90be1e51a53492f"
+    },
+    {
+      "asset": "Maple.webp",
+      "size": 1059370,
+      "sha256": "100b0555f0e025af2cc36c65692e07539a94bf93ea61a0fcde1c025c374d50ef"
+    },
+    {
+      "asset": "Olive0-s.webp",
+      "size": 343402,
+      "sha256": "e51ab2b55b9e36ba454ecb62aba9dd5210f7c8a5dcc912ed90befbf3a733cf18"
+    },
+    {
+      "asset": "Olive0.webp",
+      "size": 909502,
+      "sha256": "89f087d222d458ae2c9e7edafde45da0630405bf3a26e79d421f68ec165fb13c"
+    },
+    {
+      "asset": "trees.bin",
+      "size": 2268704,
+      "sha256": "d09a0e19f0f26a1ae2f73220b59bd069e4fd481e28ecde6edb803c41ec43fa0f"
+    },
+    {
+      "asset": "WindowTree1-s.webp",
+      "size": 354542,
+      "sha256": "7ae6c597aa00e5088f339e526d0f2e65d713b46f0868914ab8c4597c5294a00c"
+    },
+    {
+      "asset": "WindowTree1.webp",
+      "size": 937776,
+      "sha256": "2868cab0d6585bb5bcd7041c62c149dacb7ce9ba51e40ecffc70457b5b09d1e3"
+    }
+  ]
+}

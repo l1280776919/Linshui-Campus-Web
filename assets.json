@@ -51,18 +51,6 @@
     "bytes": 2559882,
     "sha256": "c6b0f98ad37aff1f57bfbc05f11067f1b335d4904c9663fce4388e30f633211a"
   },
-  "grove/beds-s.webp": {
-    "bytes": 345128,
-    "sha256": "53f29896dc1fe394f938d1a6fc881d3cbd44c0aea3c3d38ef0924aa63adfe98e"
-  },
-  "grove/beds.bin": {
-    "bytes": 1429604,
-    "sha256": "8cbfee62f7a190dca8e5da0b9b80dc44b50a356670d1b69d034a52b9b7b2fc4c"
-  },
-  "grove/beds.webp": {
-    "bytes": 843304,
-    "sha256": "3ad49e73e1e1151320b9e633a524b5f52e783c5bc7cc6b9f4fd2c764484f73ad"
-  },
   "grove/Crown-s.webp": {
     "bytes": 329114,
     "sha256": "00cddbc948b95ddcd0be47cb415d07c7d31e3c14e9a388e4e67de3abac386443"
@@ -78,10 +66,6 @@
   "grove/Elm0.webp": {
     "bytes": 868468,
     "sha256": "808ed909e838e1f9563262d8868da2ddead099a786f304bd06f443b9b10609a8"
-  },
-  "grove/lawn.bin": {
-    "bytes": 818158,
-    "sha256": "c7394e68419e688ec0bae80617b88637aec57c1918fa3b8312ccebf9c03067b6"
   },
   "grove/Maple-s.webp": {
     "bytes": 358554,
@@ -99,10 +83,6 @@
     "bytes": 909502,
     "sha256": "89f087d222d458ae2c9e7edafde45da0630405bf3a26e79d421f68ec165fb13c"
   },
-  "grove/trees.bin": {
-    "bytes": 2268704,
-    "sha256": "d09a0e19f0f26a1ae2f73220b59bd069e4fd481e28ecde6edb803c41ec43fa0f"
-  },
   "grove/WindowTree1-s.webp": {
     "bytes": 354542,
     "sha256": "7ae6c597aa00e5088f339e526d0f2e65d713b46f0868914ab8c4597c5294a00c"
@@ -110,6 +90,26 @@
   "grove/WindowTree1.webp": {
     "bytes": 937776,
     "sha256": "2868cab0d6585bb5bcd7041c62c149dacb7ce9ba51e40ecffc70457b5b09d1e3"
+  },
+  "grove/beds-s.webp": {
+    "bytes": 345128,
+    "sha256": "53f29896dc1fe394f938d1a6fc881d3cbd44c0aea3c3d38ef0924aa63adfe98e"
+  },
+  "grove/beds.bin": {
+    "bytes": 1429604,
+    "sha256": "8cbfee62f7a190dca8e5da0b9b80dc44b50a356670d1b69d034a52b9b7b2fc4c"
+  },
+  "grove/beds.webp": {
+    "bytes": 843304,
+    "sha256": "3ad49e73e1e1151320b9e633a524b5f52e783c5bc7cc6b9f4fd2c764484f73ad"
+  },
+  "grove/lawn.bin": {
+    "bytes": 818158,
+    "sha256": "c7394e68419e688ec0bae80617b88637aec57c1918fa3b8312ccebf9c03067b6"
+  },
+  "grove/trees.bin": {
+    "bytes": 2268704,
+    "sha256": "d09a0e19f0f26a1ae2f73220b59bd069e4fd481e28ecde6edb803c41ec43fa0f"
   },
   "site/campus-1.bin": {
     "bytes": 1880494,
