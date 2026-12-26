@@ -1,0 +1,814 @@
+{
+  "scope": "Linshui campus browser viewer. Source assets are adapted for web use. File names identify assets before bundling.",
+  "campus_art": {
+    "creator": "l1280776919",
+    "source": "https://github.com/l1280776919/Linshui-Campus-UE5",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "Original campus scene and artwork. Excludes third-party assets. Geometry simplified and textures repacked for the web."
+  },
+  "software": [
+    {
+      "name": "three",
+      "version": "0.180.0",
+      "source": "https://www.npmjs.com/package/three/v/0.180.0",
+      "license": "MIT",
+      "copyright": "Copyright © 2010-2025 three.js authors",
+      "usage": "WebGL renderer",
+      "notice": "three-MIT.txt",
+      "notice_sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "name": "meshoptimizer",
+      "version": "1.3.0",
+      "source": "https://www.npmjs.com/package/meshoptimizer/v/1.3.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2016-2026 Arseny Kapoulkine",
+      "usage": "MeshoptDecoder",
+      "notice": "meshoptimizer-MIT.txt",
+      "notice_sha256": "f03037ca7bad1e3eb7f4a63fa6084a8baabd5ba30d3c239a9a7f35705d873e26"
+    },
+    {
+      "name": "fflate",
+      "version": "0.8.2",
+      "source": "https://github.com/101arrowz/fflate/tree/v0.8.2",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2023 Arjun Barrett",
+      "usage": "Decompression of the sky volume and roof map",
+      "notice": "fflate-MIT.txt",
+      "notice_sha256": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243"
+    }
+  ],
+  "fonts_and_icons": [
+    {
+      "name": "Noto Serif SC Bold",
+      "source": "https://fonts.google.com/specimen/Noto+Serif+SC",
+      "license": "OFL-1.1",
+      "notice": "NotoSerifSC-OFL.txt",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7RlrCWv847hdDWC.ttf",
+      "sha256": "9c6a2ba736e4b499c84f65ce366bd3625c0401885fd3e585ace50fb738b96ff6",
+      "notice_sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+      "embedded_copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/)."
+    },
+    {
+      "name": "Noto Sans SC",
+      "source": "https://fonts.google.com/specimen/Noto+Sans+SC",
+      "license": "OFL-1.1",
+      "notice": "NotoSansSC-OFL.txt",
+      "url": "https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "notice_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "embedded_copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'."
+    },
+    {
+      "name": "Barlow Condensed SemiBold",
+      "source": "https://fonts.google.com/specimen/Barlow+Condensed",
+      "license": "OFL-1.1",
+      "notice": "BarlowCondensed-OFL.txt",
+      "url": "https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf",
+      "sha256": "7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9",
+      "notice_sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "embedded_copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)"
+    },
+    {
+      "name": "Phosphor Icons 2.1.2",
+      "source": "https://www.npmjs.com/package/@phosphor-icons/web/v/2.1.2",
+      "license": "MIT",
+      "notice": "Phosphor-LICENSE.txt",
+      "url": "https://registry.npmjs.org/@phosphor-icons/web/-/web-2.1.2.tgz#package/src/regular/Phosphor.ttf",
+      "sha256": "06b91e022b7ee899a63efced879392a74f0bacbda54e4467e9f663220d173a10",
+      "copyright": "Copyright (c) 2020-2021 Phosphor Icons",
+      "notice_sha256": "687fbe52d0eb5c2353eca27a4037e889145ee0b584d3b1abf67581c4a4a4e47c",
+      "embedded_copyright": "Phosphor Icons"
+    }
+  ],
+  "terrain": {
+    "dataset": "Copernicus DEM GLO-30 Public (2021 release)",
+    "source": "https://registry.opendata.aws/copernicus-dem/",
+    "doi": "https://doi.org/10.5270/ESA-c5d3d65",
+    "license": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "original_notice": "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "credit": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+    "tiles": [
+      {
+        "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E106_00_DEM/Copernicus_DSM_COG_10_N30_00_E106_00_DEM.tif",
+        "sha256": "18e5f13898834ca8c18c98c9c07bd639e57394d61174045020094639f79de84c"
+      },
+      {
+        "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E107_00_DEM/Copernicus_DSM_COG_10_N30_00_E107_00_DEM.tif",
+        "sha256": "f796924b35c166054326adada50067202b44eb58f5842e025e845b54deed2acf"
+      }
+    ],
+    "derivative": [
+      "Hills_Inner_00",
+      "Hills_Inner_01",
+      "Hills_Inner_02",
+      "Hills_Inner_03",
+      "Hills_Inner_04",
+      "Hills_Inner_05",
+      "Hills_Inner_06",
+      "Hills_Inner_07",
+      "Hills_Outer_00",
+      "Hills_Outer_01",
+      "Hills_Outer_02",
+      "Hills_Outer_03",
+      "Hills_Outer_04",
+      "Hills_Outer_05",
+      "Hills_Outer_06",
+      "Hills_Outer_07"
+    ],
+    "license_document": "https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf#page=22",
+    "license_section": "COP-DEM-GLO-30-F, pp. 22-24, Article 6",
+    "disclaimer": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.",
+    "downstream": "Retain the attribution and disclaimer, pass on these obligations and do not imply official endorsement.",
+    "notice": "Copernicus-DEM.pdf",
+    "notice_sha256": "bb4a01dcd7f61acefa81c9ccd76af975e12096158169acf0d7b5c44c26c8701f"
+  },
+  "cc0": {
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+    "notice": "CC0-1.0.txt",
+    "notice_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  "poly_haven": {
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "credits_source": "https://api.polyhaven.com/assets",
+    "assets": [
+      {
+        "id": "white_maple_veneer",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/white_maple_veneer",
+        "group": "finish",
+        "tile": 1,
+        "name": "White Maple Veneer",
+        "authors": {
+          "Jenelle van Heerden": "All"
+        }
+      },
+      {
+        "id": "rough_linen",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/rough_linen",
+        "group": "finish",
+        "tile": 2,
+        "name": "Rough Linen",
+        "authors": {
+          "colormass": "Photography",
+          "Rico Cilliers": "Processing"
+        }
+      },
+      {
+        "id": "painted_concrete_02",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/painted_concrete_02",
+        "group": "finish",
+        "tile": 4,
+        "name": "Painted Concrete 02",
+        "authors": {
+          "Rob Tuytel": "All"
+        }
+      },
+      {
+        "id": "corrugated_iron_03",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/corrugated_iron_03",
+        "group": "finish",
+        "tile": 5,
+        "name": "Corrugated Iron 03",
+        "authors": {
+          "Charlotte Baglioni": "All"
+        }
+      },
+      {
+        "id": "white_plaster_02",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/white_plaster_02",
+        "group": "finish",
+        "tile": 6,
+        "name": "White Plaster 02",
+        "authors": {
+          "Rob Tuytel": "All"
+        }
+      },
+      {
+        "id": "grey_plaster_02",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/grey_plaster_02",
+        "group": "finish",
+        "tile": 7,
+        "name": "Grey Plaster 02",
+        "authors": {
+          "Rob Tuytel": "All"
+        }
+      },
+      {
+        "id": "asphalt_02",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/asphalt_02",
+        "group": "finish",
+        "tile": 8,
+        "name": "Asphalt 02",
+        "authors": {
+          "Rob Tuytel": "All"
+        }
+      },
+      {
+        "id": "grass_ground",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/grass_ground",
+        "group": "finish",
+        "tile": 9,
+        "name": "Grass Ground",
+        "authors": {
+          "Charlotte Baglioni": "All"
+        }
+      },
+      {
+        "id": "large_grey_tiles",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/large_grey_tiles",
+        "group": "finish",
+        "tile": 10,
+        "name": "Large Grey Tiles",
+        "authors": {
+          "Rob Tuytel": "All"
+        }
+      },
+      {
+        "id": "granite_tile_02",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/granite_tile_02",
+        "group": "finish",
+        "tile": 11,
+        "name": "Granite Tile 02",
+        "authors": {
+          "Charlotte Baglioni": "All"
+        }
+      },
+      {
+        "id": "rubberized_track",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/rubberized_track",
+        "group": "finish",
+        "tile": 12,
+        "name": "Rubberized Track",
+        "authors": {
+          "Charlotte Baglioni": "All"
+        }
+      },
+      {
+        "id": "concrete_pavement_02",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/concrete_pavement_02",
+        "group": "finish",
+        "tile": 13,
+        "name": "Concrete Pavement 02",
+        "authors": {
+          "Charlotte Baglioni": "All"
+        }
+      },
+      {
+        "id": "rock_boulder_dry",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/rock_boulder_dry",
+        "group": "finish",
+        "tile": 14,
+        "name": "Rock Boulder Dry",
+        "authors": {
+          "Dimitrios Savva": "Photography",
+          "Rico Cilliers": "Processing"
+        }
+      },
+      {
+        "id": "rectangular_facade_tiles",
+        "kind": "material",
+        "source": "https://polyhaven.com/a/rectangular_facade_tiles",
+        "group": "finish",
+        "tile": 15,
+        "name": "Rectangular Facade Tiles",
+        "authors": {
+          "Charlotte Baglioni": "All"
+        }
+      },
+      {
+        "id": "wall_clock",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/wall_clock",
+        "group": "props",
+        "slots": [
+          "ModelClock0"
+        ],
+        "name": "Wall Clock",
+        "authors": {
+          "PierreB3D": "All"
+        }
+      },
+      {
+        "id": "plastic_broom",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/plastic_broom",
+        "group": "props",
+        "slots": [
+          "ModelBroom0",
+          "ModelBroom1"
+        ],
+        "name": "Plastic Broom",
+        "authors": {
+          "L": "All"
+        }
+      },
+      {
+        "id": "potted_plant_01",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/potted_plant_01",
+        "group": "props",
+        "slots": [
+          "ModelTopiary0",
+          "ModelTopiary1"
+        ],
+        "name": "Potted Plant 01",
+        "authors": {
+          "Rico Cilliers": "All"
+        }
+      },
+      {
+        "id": "potted_plant_02",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/potted_plant_02",
+        "group": "props",
+        "slots": [
+          "ModelAlocasia0",
+          "ModelAlocasia1"
+        ],
+        "name": "Potted Plant 02",
+        "authors": {
+          "Rico Cilliers": "All"
+        }
+      },
+      {
+        "id": "potted_plant_04",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/potted_plant_04",
+        "group": "props",
+        "slots": [
+          "ModelHaworthia0"
+        ],
+        "name": "Potted Plant 04",
+        "authors": {
+          "James Ray Cock": "All"
+        }
+      },
+      {
+        "id": "plastic_thermos",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/plastic_thermos",
+        "group": "props",
+        "slots": [
+          "ModelFlask0"
+        ],
+        "name": "Plastic Thermos",
+        "authors": {
+          "PierreB3D": "All"
+        }
+      },
+      {
+        "id": "food_apple_01",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/food_apple_01",
+        "group": "props",
+        "slots": [
+          "ModelApple0"
+        ],
+        "name": "Food Apple 01",
+        "authors": {
+          "Oliver Harries": "All"
+        }
+      },
+      {
+        "id": "plastic_crate_02",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/plastic_crate_02",
+        "group": "props",
+        "slots": [
+          "ModelCrate0"
+        ],
+        "name": "Plastic Crate 02",
+        "authors": {
+          "Fabi_G": "All"
+        }
+      },
+      {
+        "id": "clipboard",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/clipboard",
+        "group": "props",
+        "slots": [
+          "ModelClip0"
+        ],
+        "name": "Clipboard",
+        "authors": {
+          "ProgrammerOnCoffee": "All"
+        }
+      },
+      {
+        "id": "binder_notebook",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/binder_notebook",
+        "group": "props",
+        "slots": [
+          "ModelDiary0"
+        ],
+        "name": "Binder Notebook",
+        "authors": {
+          "DaDrood": "All"
+        }
+      },
+      {
+        "id": "wooden_cutting_board",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/wooden_cutting_board",
+        "group": "props",
+        "slots": [
+          "ModelBoard0"
+        ],
+        "name": "Wooden Cutting Board",
+        "authors": {
+          "Kuutti Siitonen": "All"
+        }
+      },
+      {
+        "id": "yellow_onion",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/yellow_onion",
+        "group": "props",
+        "slots": [
+          "ModelOnion0"
+        ],
+        "name": "Yellow Onion",
+        "authors": {
+          "Kuutti Siitonen": "All"
+        }
+      },
+      {
+        "id": "food_ginger_01",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/food_ginger_01",
+        "group": "props",
+        "slots": [
+          "ModelGinger0"
+        ],
+        "name": "Food Ginger 01",
+        "authors": {
+          "Oliver Harries": "All"
+        }
+      },
+      {
+        "id": "pot_enamel_01",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/pot_enamel_01",
+        "group": "props",
+        "slots": [
+          "ModelEnamel0"
+        ],
+        "name": "Pot Enamel 01",
+        "authors": {
+          "Kuutti Siitonen": "All"
+        }
+      },
+      {
+        "id": "food_pears_asian_01",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/food_pears_asian_01",
+        "group": "props",
+        "slots": [
+          "ModelPears0"
+        ],
+        "name": "Pears Asian 01",
+        "authors": {
+          "Amal Kumar": "All"
+        }
+      },
+      {
+        "id": "dustpan",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/dustpan",
+        "group": "props",
+        "slots": [
+          "ModelDustpan0"
+        ],
+        "name": "Dustpan",
+        "authors": {
+          "Balen": "All"
+        }
+      },
+      {
+        "id": "rock_face_01",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/rock_face_01",
+        "group": "props",
+        "slots": [
+          "ModelCragA0"
+        ],
+        "name": "Rock Face 01",
+        "authors": {
+          "Dario Barresi": "All"
+        }
+      },
+      {
+        "id": "rock_face_02",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/rock_face_02",
+        "group": "props",
+        "slots": [
+          "ModelCragB0"
+        ],
+        "name": "Rock Face 02",
+        "authors": {
+          "Dario Barresi": "All",
+          "Rico Cilliers": "processing"
+        }
+      },
+      {
+        "id": "coastal_cliff_01",
+        "kind": "geometry reference",
+        "source": "https://polyhaven.com/a/coastal_cliff_01",
+        "group": "props",
+        "usage": "Geometry reference for the island rim only",
+        "name": "Coastal Cliff 01",
+        "authors": {
+          "Rob Tuytel": "Photography, processing",
+          "Rico Cilliers": "cleanup"
+        }
+      },
+      {
+        "id": "tree_small_02",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/tree_small_02",
+        "group": "grove",
+        "name": "Tree Small 02",
+        "authors": {
+          "Rico Cilliers": "All"
+        }
+      },
+      {
+        "id": "island_tree_02",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/island_tree_02",
+        "group": "grove",
+        "name": "Island Tree 02",
+        "authors": {
+          "Rob Tuytel": "scanning, processing",
+          "Rico Cilliers": "cleanup, processing"
+        }
+      },
+      {
+        "id": "grass_bermuda_01",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/grass_bermuda_01",
+        "group": "grove",
+        "name": "Grass Bermuda 01",
+        "authors": {
+          "Rico Cilliers": "All"
+        }
+      },
+      {
+        "id": "grass_medium_02",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/grass_medium_02",
+        "group": "grove",
+        "name": "Grass Medium 02",
+        "authors": {
+          "Rico Cilliers": "All"
+        }
+      },
+      {
+        "id": "fern_02",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/fern_02",
+        "group": "grove",
+        "name": "Fern 02",
+        "authors": {
+          "Rob Tuytel": "scanning",
+          "Rico Cilliers": "modeling"
+        }
+      },
+      {
+        "id": "shrub_02",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/shrub_02",
+        "group": "grove",
+        "name": "Shrub 02",
+        "authors": {
+          "Rico Cilliers": "All"
+        }
+      },
+      {
+        "id": "shrub_04",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/shrub_04",
+        "group": "grove",
+        "name": "Shrub 04",
+        "authors": {
+          "Rico Cilliers": "All"
+        }
+      },
+      {
+        "id": "shrub_03",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/shrub_03",
+        "group": "grove",
+        "name": "Shrub 03",
+        "authors": {
+          "Rico Cilliers": "All"
+        }
+      },
+      {
+        "id": "periwinkle_plant",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/periwinkle_plant",
+        "group": "grove",
+        "name": "Periwinkle Plant",
+        "authors": {
+          "Amal Kumar": "All"
+        }
+      },
+      {
+        "id": "weed_plant_02",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/weed_plant_02",
+        "group": "grove",
+        "name": "Weed Plant 02",
+        "authors": {
+          "Rob Tuytel": "Photography",
+          "Rico Cilliers": "Modeling"
+        }
+      },
+      {
+        "id": "flower_gazania",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/flower_gazania",
+        "group": "grove",
+        "name": "Flower Gazania",
+        "authors": {
+          "James Ray Cock": "modeling",
+          "Jenelle van Heerden": "Photography"
+        }
+      },
+      {
+        "id": "rock_moss_set_01",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/rock_moss_set_01",
+        "group": "grove",
+        "name": "Rock Moss Set 01",
+        "authors": {
+          "Kless Gyzen": "All"
+        }
+      },
+      {
+        "id": "jacaranda_tree",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/jacaranda_tree",
+        "group": "grove",
+        "name": "Jacaranda Tree",
+        "authors": {
+          "Rob Tuytel": "guidance",
+          "Rico Cilliers": "All"
+        }
+      },
+      {
+        "id": "island_tree_01",
+        "kind": "model",
+        "source": "https://polyhaven.com/a/island_tree_01",
+        "group": "grove",
+        "name": "Island Tree 01",
+        "authors": {
+          "Rob Tuytel": "scanning, processing",
+          "Rico Cilliers": "cleanup, processing"
+        }
+      },
+      {
+        "id": "kloofendal_48d_partly_cloudy_puresky",
+        "kind": "HDRI",
+        "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+        "group": "sky",
+        "file": "fair.webp",
+        "source_sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88",
+        "web_sha256": "331668c8232818d566e7aeed98e811ac7854760feedf7b76df0f8ecc0a3faf11",
+        "angle_from_zenith": 90,
+        "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+        "authors": {
+          "Greg Zaal": "Original",
+          "Jarod Guest": "Sky edits"
+        }
+      },
+      {
+        "id": "kloofendal_overcast_puresky",
+        "kind": "HDRI",
+        "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+        "group": "sky",
+        "file": "grey.webp",
+        "source_sha256": "77ade807bd208195073a51b970dea574fa70cd80cf666aeedf5cd416ab5c8abd",
+        "web_sha256": "6b8871ee2216a525b79a9e1c6c1bef6de473acf2f03a4fc6777c3e560c3ebf7b",
+        "angle_from_zenith": 90,
+        "name": "Kloofendal Overcast (Pure Sky)",
+        "authors": {
+          "Greg Zaal": "All"
+        }
+      },
+      {
+        "id": "qwantani_dusk_2_puresky",
+        "kind": "HDRI",
+        "source": "https://polyhaven.com/a/qwantani_dusk_2_puresky",
+        "group": "sky",
+        "file": "dusk.webp",
+        "source_sha256": "dbe5f750e4753f51ef8d178553318ad8550035cac0ce5cfab058e76cf8f021d2",
+        "web_sha256": "e9c14f132e51b9324a61acd7705e9019a2f95365aa2aed0b2ede006f7d119933",
+        "angle_from_zenith": 90,
+        "name": "Qwantani Dusk 2 (Pure Sky)",
+        "authors": {
+          "Greg Zaal": "Photography",
+          "Jarod Guest": "Processing"
+        }
+      },
+      {
+        "id": "seal_point_rocks",
+        "kind": "HDRI",
+        "source": "https://polyhaven.com/a/seal_point_rocks",
+        "group": "sky",
+        "file": "front.webp",
+        "source_sha256": "a6ad0a8bc884a9d4700164f6ea68f6f0fab445ac86b4bbe4cad6ca23fc3909d4",
+        "web_sha256": "c7a5604c8425ee28e5cadeef843af0cdaa897e9b1d894ffac2b0e527b417e9eb",
+        "angle_from_zenith": 66,
+        "name": "Seal Point Rocks",
+        "authors": {
+          "Jenelle van Heerden": "All"
+        }
+      }
+    ]
+  },
+  "ambientCG": {
+    "license": "CC0-1.0",
+    "license_url": "https://docs.ambientcg.com/license/",
+    "assets": [
+      {
+        "id": "Terrazzo001",
+        "kind": "material",
+        "source": "https://ambientcg.com/a/Terrazzo001",
+        "group": "finish",
+        "tile": 0
+      },
+      {
+        "id": "Metal009",
+        "kind": "material",
+        "source": "https://ambientcg.com/a/Metal009",
+        "group": "finish",
+        "tile": 3
+      }
+    ]
+  },
+  "blenderkit": {
+    "assets": [
+      {
+        "name": "Ahorn tree",
+        "credit": "Blendkit Community",
+        "source": "https://www.blenderkit.com/api/v1/assets/608b63e1-a9c0-411a-b2ef-530c68016529/",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "5315cf7f1c7030e89aa1b71bb408d8e5c84d460a7a49ba61e8d7287f5e99eb7c"
+      }
+    ]
+  },
+  "generated_media": [
+    {
+      "tool": "ImageGen",
+      "use": "Canteen food texture atlas, twelve dishes"
+    },
+    {
+      "tool": "Sound",
+      "assets": [
+        {
+          "name": "LS_Trees.wav",
+          "description": "Wind, rustling leaves and birds",
+          "source_sha256": "26bd5cb383b1a58fbf9a542b9e4cb500035c628b41ce26a77136571f85974e36",
+          "web_asset": "Trees.mp3",
+          "web_sha256": "a481c69f365dc11ee56ea400b5c14a4d46afdc836d5af753952a4ef34e716178"
+        },
+        {
+          "name": "LS_Courtyard.wav",
+          "description": "Rain in a courtyard",
+          "source_sha256": "54d911f674ead63e373a8e04dc2beeacba709f0bb263121911575e576b25502c",
+          "web_asset": "Courtyard.mp3",
+          "web_sha256": "ca1ab3c62d3b66dc0681bc330dcc28212d3f7b0b5d990341a61528697a5ac633"
+        },
+        {
+          "name": "LS_Fans.wav",
+          "description": "Ceiling fans",
+          "source_sha256": "2e9f101b27a0dc7212d4f5b5a18a5c147fd3fe2c7a36599d8bc4aae44126fe0c",
+          "web_asset": "Fans.mp3",
+          "web_sha256": "eefea4c4c92880c2074603437ccece6b1133f68332b047f72a19ed5ab390c225"
+        }
+      ]
+    }
+  ]
+}

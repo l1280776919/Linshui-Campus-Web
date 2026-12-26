@@ -1,0 +1,16 @@
+/node_modules/
+/dist/
+/artifacts/
+/data/*
+!/data/sky/
+!/data/grove/
+/data/sky/*
+/data/grove/*
+!/data/sky/sources.json
+!/data/grove/sources.json
+*.log
+*.partial
+.env*
+.DS_Store
+Thumbs.db
+__pycache__/

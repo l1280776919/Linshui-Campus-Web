@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>制作与署名 · 邻中一日</title>
+  <style>
+    :root{color-scheme:light;--paper:#faf8f2;--ink:#25241f;--muted:#676357;--accent:#9e3e28;--rule:#d8d2c4}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+    main{max-width:54rem;margin:auto;padding:0 clamp(20px,5vw,52px) 4rem}
+    a{color:var(--accent);text-underline-offset:.23em;text-decoration-thickness:1px}
+    a:hover{text-decoration-thickness:2px}
+    :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+    nav,footer{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;font-size:.9rem;color:var(--muted)}
+    nav{padding:1.25rem 0;border-bottom:1px solid var(--ink)}
+    nav a,footer a{text-decoration:none}
+    header{padding:3.1rem 0 2.4rem}
+    h1,h2,.name{font-family:"Songti SC","STSong","SimSun",serif;line-height:1.4}
+    h1{font-size:clamp(2.1rem,6.7vw,3.4rem);margin:0;letter-spacing:.05em}
+    .name{font-size:1.1rem;color:var(--ink);letter-spacing:.13em;font-weight:700}
+    h2{margin:0 0 1rem;font-size:1.55rem}
+    h2 small{display:inline-block;width:2.25rem;color:var(--accent);font:italic 1rem Georgia,serif}
+    section{border-top:1px solid var(--rule);padding:1.9rem 0 2rem}
+    p{margin:0 0 .9rem}
+    p:last-child{margin-bottom:0}
+    .intro{margin:.75rem 0 0;color:var(--muted)}
+    .note,blockquote,li span,summary span{font-size:.9rem;color:var(--muted)}
+    blockquote{line-height:1.65;padding-left:1rem;margin:1rem 0 1.25rem;border-left:2px solid var(--accent);color:var(--ink)}
+    .items{padding:0;margin:0;list-style:none}
+    .items li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem 1.5rem;align-items:baseline;border-top:1px solid var(--rule);padding:.7rem 0;line-height:1.6}
+    details{border-top:1px solid var(--rule)}
+    details:last-of-type{border-bottom:1px solid var(--rule);margin-bottom:1.25rem}
+    summary{padding:.75rem 0;cursor:pointer;font-weight:600}
+    summary::marker{color:var(--accent)}
+    summary span{float:right;font-weight:400}
+    details ul{font-size:.925rem}
+    details .items li{padding:.5rem .25rem}
+    footer{padding:1rem 0;border-top:1px solid var(--ink)}
+    @media(max-width:560px){header{padding:2rem 0}.items li{grid-template-columns:1fr;gap:.15rem}section{padding:1.5rem 0}body{font-size:15px}}
+    @media print{body{background:white}nav,footer{display:none}section{break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="校园漫游">
+      <a href="../index.html">← 返回校园</a>
+      <span class="name">邻中一日</span>
+    </nav>
+    <header>
+      <h1>制作与署名</h1>
+      <p class="intro">四川省邻水中学老校区 · 网页漫游版</p>
+    </header>
+
+    <section>
+      <h2><small>01</small>校园与声音</h2>
+      <p><strong>l1280776919</strong> 制作了校园建筑、室内陈设与浮空岛场景。网页版沿用<a href="https://github.com/l1280776919/Linshui-Campus-UE5">原 UE 工程</a>的建模，简化网格，重排材质图集，并按浏览器的渲染方式调整了植被、光照和天气。</p>
+      <p>教室里的板书、讲义和笔记为场景示意。食堂菜品图由 ImageGen 生成。风吹树叶与鸟鸣、院落雨声和吊扇声由 Sound 生成，经过剪辑和转码，未在学校现场录音。</p>
+      <p class="note">复用校园原创模型与美术时，请按 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> 署名，链接原作与许可并说明改动。第三方内容按各自条款使用。校名与标识相关权利归各权利人。场景依据不同时期的公开影像推演，未经校方核定。</p>
+    </section>
+
+    <section>
+      <h2><small>02</small>远山与高程</h2>
+      <p>窗外的山脊取自 <a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM GLO-30 Public</a> 的两幅地表高程图。项目采用 2021 版数据，经采样、坐标转换和局部调整后生成 16 块远山网格。</p>
+      <p class="note">原始数据署名</p>
+      <blockquote lang="en">© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</blockquote>
+      <p class="note">本场景使用的衍生地形署名与免责声明</p>
+      <blockquote lang="en">
+        <p>produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+        <p>The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.</p>
+      </blockquote>
+      <p>转发或公开这部分地形及其衍生成果时，请保留相应署名和免责声明，并向后续使用者传递同等义务。不得暗示数据提供方、许可方或 Copernicus 相关机构为作品背书。</p>
+      <p class="note"><a href="Copernicus-DEM.pdf#page=22">本地许可原文，第 22–24 页</a>　<a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM">官方使用条款</a>　<a href="https://doi.org/10.5270/ESA-c5d3d65">DOI 10.5270/ESA-c5d3d65</a></p>
+    </section>
+
+    <section>
+      <h2><small>03</small>模型、材质与天空</h2>
+      <p>本节列出的素材采用 <a href="CC0-1.0.txt">CC0 1.0</a>。下方按用途列出 <a href="https://polyhaven.com/license">Poly Haven</a> 的作品和作者。天空图仅截取地平线以上的部分，Coastal Cliff 01 用于采样崖壁起伏。</p>
+      <details>
+        <summary>天空<span>4 项</span></summary>
+        <ul class="items">
+          <li><a href="https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky" lang="en">Kloofendal 48d Partly Cloudy (Pure Sky)</a><span>Greg Zaal、Jarod Guest</span></li>
+          <li><a href="https://polyhaven.com/a/kloofendal_overcast_puresky" lang="en">Kloofendal Overcast (Pure Sky)</a><span>Greg Zaal</span></li>
+          <li><a href="https://polyhaven.com/a/qwantani_dusk_2_puresky" lang="en">Qwantani Dusk 2 (Pure Sky)</a><span>Greg Zaal、Jarod Guest</span></li>
+          <li><a href="https://polyhaven.com/a/seal_point_rocks" lang="en">Seal Point Rocks</a><span>Jenelle van Heerden</span></li>
+        </ul>
+      </details>
+      <details>
+        <summary>植被与苔石<span>14 项</span></summary>
+        <ul class="items">
+          <li><a href="https://polyhaven.com/a/fern_02" lang="en">Fern 02</a><span>Rob Tuytel、Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/flower_gazania" lang="en">Flower Gazania</a><span>James Ray Cock、Jenelle van Heerden</span></li>
+          <li><a href="https://polyhaven.com/a/grass_bermuda_01" lang="en">Grass Bermuda 01</a><span>Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/grass_medium_02" lang="en">Grass Medium 02</a><span>Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/island_tree_01" lang="en">Island Tree 01</a><span>Rob Tuytel、Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/island_tree_02" lang="en">Island Tree 02</a><span>Rob Tuytel、Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/jacaranda_tree" lang="en">Jacaranda Tree</a><span>Rob Tuytel、Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/periwinkle_plant" lang="en">Periwinkle Plant</a><span>Amal Kumar</span></li>
+          <li><a href="https://polyhaven.com/a/rock_moss_set_01" lang="en">Rock Moss Set 01</a><span>Kless Gyzen</span></li>
+          <li><a href="https://polyhaven.com/a/shrub_02" lang="en">Shrub 02</a><span>Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/shrub_03" lang="en">Shrub 03</a><span>Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/shrub_04" lang="en">Shrub 04</a><span>Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/tree_small_02" lang="en">Tree Small 02</a><span>Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/weed_plant_02" lang="en">Weed Plant 02</a><span>Rob Tuytel、Rico Cilliers</span></li>
+        </ul>
+      </details>
+      <details>
+        <summary>室内物件与崖壁<span>19 项</span></summary>
+        <ul class="items">
+          <li><a href="https://polyhaven.com/a/binder_notebook" lang="en">Binder Notebook</a><span>DaDrood</span></li>
+          <li><a href="https://polyhaven.com/a/clipboard" lang="en">Clipboard</a><span>ProgrammerOnCoffee</span></li>
+          <li><a href="https://polyhaven.com/a/coastal_cliff_01" lang="en">Coastal Cliff 01</a><span>Rob Tuytel、Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/dustpan" lang="en">Dustpan</a><span>Balen</span></li>
+          <li><a href="https://polyhaven.com/a/food_apple_01" lang="en">Food Apple 01</a><span>Oliver Harries</span></li>
+          <li><a href="https://polyhaven.com/a/food_ginger_01" lang="en">Food Ginger 01</a><span>Oliver Harries</span></li>
+          <li><a href="https://polyhaven.com/a/food_pears_asian_01" lang="en">Pears Asian 01</a><span>Amal Kumar</span></li>
+          <li><a href="https://polyhaven.com/a/plastic_broom" lang="en">Plastic Broom</a><span>L</span></li>
+          <li><a href="https://polyhaven.com/a/plastic_crate_02" lang="en">Plastic Crate 02</a><span>Fabi_G</span></li>
+          <li><a href="https://polyhaven.com/a/plastic_thermos" lang="en">Plastic Thermos</a><span>PierreB3D</span></li>
+          <li><a href="https://polyhaven.com/a/pot_enamel_01" lang="en">Pot Enamel 01</a><span>Kuutti Siitonen</span></li>
+          <li><a href="https://polyhaven.com/a/potted_plant_01" lang="en">Potted Plant 01</a><span>Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/potted_plant_02" lang="en">Potted Plant 02</a><span>Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/potted_plant_04" lang="en">Potted Plant 04</a><span>James Ray Cock</span></li>
+          <li><a href="https://polyhaven.com/a/rock_face_01" lang="en">Rock Face 01</a><span>Dario Barresi</span></li>
+          <li><a href="https://polyhaven.com/a/rock_face_02" lang="en">Rock Face 02</a><span>Dario Barresi、Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/wall_clock" lang="en">Wall Clock</a><span>PierreB3D</span></li>
+          <li><a href="https://polyhaven.com/a/wooden_cutting_board" lang="en">Wooden Cutting Board</a><span>Kuutti Siitonen</span></li>
+          <li><a href="https://polyhaven.com/a/yellow_onion" lang="en">Yellow Onion</a><span>Kuutti Siitonen</span></li>
+        </ul>
+      </details>
+      <details>
+        <summary>铺装与建筑表面<span>14 项</span></summary>
+        <ul class="items">
+          <li><a href="https://polyhaven.com/a/asphalt_02" lang="en">Asphalt 02</a><span>Rob Tuytel</span></li>
+          <li><a href="https://polyhaven.com/a/concrete_pavement_02" lang="en">Concrete Pavement 02</a><span>Charlotte Baglioni</span></li>
+          <li><a href="https://polyhaven.com/a/corrugated_iron_03" lang="en">Corrugated Iron 03</a><span>Charlotte Baglioni</span></li>
+          <li><a href="https://polyhaven.com/a/granite_tile_02" lang="en">Granite Tile 02</a><span>Charlotte Baglioni</span></li>
+          <li><a href="https://polyhaven.com/a/grass_ground" lang="en">Grass Ground</a><span>Charlotte Baglioni</span></li>
+          <li><a href="https://polyhaven.com/a/grey_plaster_02" lang="en">Grey Plaster 02</a><span>Rob Tuytel</span></li>
+          <li><a href="https://polyhaven.com/a/large_grey_tiles" lang="en">Large Grey Tiles</a><span>Rob Tuytel</span></li>
+          <li><a href="https://polyhaven.com/a/painted_concrete_02" lang="en">Painted Concrete 02</a><span>Rob Tuytel</span></li>
+          <li><a href="https://polyhaven.com/a/rectangular_facade_tiles" lang="en">Rectangular Facade Tiles</a><span>Charlotte Baglioni</span></li>
+          <li><a href="https://polyhaven.com/a/rock_boulder_dry" lang="en">Rock Boulder Dry</a><span>Dimitrios Savva、Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/rough_linen" lang="en">Rough Linen</a><span>colormass、Rico Cilliers</span></li>
+          <li><a href="https://polyhaven.com/a/rubberized_track" lang="en">Rubberized Track</a><span>Charlotte Baglioni</span></li>
+          <li><a href="https://polyhaven.com/a/white_maple_veneer" lang="en">White Maple Veneer</a><span>Jenelle van Heerden</span></li>
+          <li><a href="https://polyhaven.com/a/white_plaster_02" lang="en">White Plaster 02</a><span>Rob Tuytel</span></li>
+        </ul>
+      </details>
+      <p><a href="https://docs.ambientcg.com/license/">ambientCG</a> 的 <a href="https://ambientcg.com/a/Terrazzo001">Terrazzo001</a> 用于水磨石地面，<a href="https://ambientcg.com/a/Metal009">Metal009</a> 用于钢制表面。</p>
+      <p>槭树取自 Blendkit Community 在 BlenderKit 发布的 <a href="https://www.blenderkit.com/api/v1/assets/608b63e1-a9c0-411a-b2ef-530c68016529/">Ahorn tree</a>。树冠、枝叶与树根已按校园场景调整。</p>
+    </section>
+
+    <section>
+      <h2><small>04</small>开源组件</h2>
+      <p>three.js 负责浏览器里的三维渲染，meshoptimizer 解码压缩后的校园网格。</p>
+      <ul class="items">
+        <li><a href="https://www.npmjs.com/package/three/v/0.180.0">three.js 0.180.0</a><span>Copyright © 2010-2025 three.js authors<br><a href="three-MIT.txt">MIT 许可原文</a></span></li>
+        <li><a href="https://github.com/101arrowz/fflate/tree/v0.8.2">fflate 0.8.2 · 天空与遮雨数据解压</a><span>Copyright (c) 2023 Arjun Barrett<br><a href="fflate-MIT.txt">MIT 许可原文</a></span></li>
+        <li><a href="https://www.npmjs.com/package/meshoptimizer/v/1.3.0">meshoptimizer 1.3.0 · MeshoptDecoder</a><span>Copyright (c) 2016-2026 Arseny Kapoulkine<br><a href="meshoptimizer-MIT.txt">MIT 许可原文</a></span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><small>05</small>字体与图标</h2>
+      <p>题字与界面只使用所需字形。下列链接可查阅各字体及图标的来源和随附许可。</p>
+      <ul class="items">
+        <li><a href="https://fonts.google.com/specimen/Noto+Serif+SC">Noto Serif SC Bold</a><span>© 2012 Google Inc.<br>© 2017-2024 Adobe<br><a href="NotoSerifSC-OFL.txt">SIL OFL 1.1</a></span></li>
+        <li><a href="https://fonts.google.com/specimen/Noto+Sans+SC">Noto Sans SC</a><span>© 2014-2021 Adobe<br>保留字体名「Source」<br><a href="NotoSansSC-OFL.txt">SIL OFL 1.1</a></span></li>
+        <li><a href="https://fonts.google.com/specimen/Barlow+Condensed">Barlow Condensed SemiBold</a><span>© 2017 The Barlow Project Authors<br><a href="BarlowCondensed-OFL.txt">SIL OFL 1.1</a></span></li>
+        <li><a href="https://www.npmjs.com/package/@phosphor-icons/web/v/2.1.2">Phosphor Icons 2.1.2</a><span>Copyright (c) 2020-2021 Phosphor Icons<br><a href="Phosphor-LICENSE.txt">MIT 许可原文</a></span></li>
+      </ul>
+    </section>
+
+    <footer>
+      <a href="../index.html">← 返回校园</a>
+      <a href="sources.json">查看完整来源清单 · JSON</a>
+    </footer>
+  </main>
+</body>
+</html>

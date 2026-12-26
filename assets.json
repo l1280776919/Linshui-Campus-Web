@@ -1,0 +1,430 @@
+{
+  "entry.json": {
+    "bytes": 2025,
+    "sha256": "2650c9885aa3d3522be7cef2546d2c901707ffa2ef79e805db60603a4af1fd5c"
+  },
+  "finish/base.webp": {
+    "bytes": 2823918,
+    "sha256": "250cd8c24cc72b3310dd2f58444511b75aac0ff29d142cb88c7b61e60d69a542"
+  },
+  "finish/books.webp": {
+    "bytes": 1922378,
+    "sha256": "a3243b47a532eb053e661be3b83bc6a7497ca3f99f7ec27987932893315751e4"
+  },
+  "finish/court.webp": {
+    "bytes": 437004,
+    "sha256": "cff420f2c6a1d23d80b0d95444d87618c2316c2219aa8cbb2c30c946a123e125"
+  },
+  "finish/lenses.bin": {
+    "bytes": 394176,
+    "sha256": "5a9cef7a71b2d3044eccbf35eac9e2e73771afabcb4244b8022760a2b9730e33"
+  },
+  "finish/lenses.json": {
+    "bytes": 2455,
+    "sha256": "6ab7b76d9f89dabaa474a2c476f8e59756e5ebc543b8156b97da38d2f4fbed6b"
+  },
+  "finish/lights.bin": {
+    "bytes": 31457280,
+    "sha256": "301df3b295972665c863ef2ed2a2e82d6d6763beea699dbee01cf1f64a7bd0e2"
+  },
+  "finish/mask.webp": {
+    "bytes": 7154108,
+    "sha256": "7cb68e1dddfa7190e69556a7e8750548d358ab74f9aab4bade3e90203a35c013"
+  },
+  "finish/materials.json": {
+    "bytes": 1604,
+    "sha256": "4f31c99560e62aa5589ab502a21066f73af0b0b65e1618fc92faab03e10819f0"
+  },
+  "finish/normals.webp": {
+    "bytes": 1079950,
+    "sha256": "27864b6e30584b49e5c8fb5bbad4b76850040beb80214b98773042aaca842366"
+  },
+  "finish/props.webp": {
+    "bytes": 1422164,
+    "sha256": "1833f528b4c2389ac89322bd370179cc367aea6d9e0284c052036523458a8909"
+  },
+  "finish/streets.bin": {
+    "bytes": 3932160,
+    "sha256": "a2aada3e32bb8ded2c086b3a35d33447d0bcf08c5523b28a9d992feb93981525"
+  },
+  "finish/type.webp": {
+    "bytes": 2559882,
+    "sha256": "c6b0f98ad37aff1f57bfbc05f11067f1b335d4904c9663fce4388e30f633211a"
+  },
+  "grove/beds-s.webp": {
+    "bytes": 345128,
+    "sha256": "53f29896dc1fe394f938d1a6fc881d3cbd44c0aea3c3d38ef0924aa63adfe98e"
+  },
+  "grove/beds.bin": {
+    "bytes": 1429604,
+    "sha256": "8cbfee62f7a190dca8e5da0b9b80dc44b50a356670d1b69d034a52b9b7b2fc4c"
+  },
+  "grove/beds.webp": {
+    "bytes": 843304,
+    "sha256": "3ad49e73e1e1151320b9e633a524b5f52e783c5bc7cc6b9f4fd2c764484f73ad"
+  },
+  "grove/Crown-s.webp": {
+    "bytes": 329114,
+    "sha256": "00cddbc948b95ddcd0be47cb415d07c7d31e3c14e9a388e4e67de3abac386443"
+  },
+  "grove/Crown.webp": {
+    "bytes": 948814,
+    "sha256": "04305d7ee46949c4627e9af5ac10b4eff20c41df07e41a2494eca43f95535aa9"
+  },
+  "grove/Elm0-s.webp": {
+    "bytes": 319024,
+    "sha256": "deb965ca19a52950ac41c919db6df2cf883dc5d8e2c316f5f5e4146f90a81abe"
+  },
+  "grove/Elm0.webp": {
+    "bytes": 868468,
+    "sha256": "808ed909e838e1f9563262d8868da2ddead099a786f304bd06f443b9b10609a8"
+  },
+  "grove/lawn.bin": {
+    "bytes": 818158,
+    "sha256": "c7394e68419e688ec0bae80617b88637aec57c1918fa3b8312ccebf9c03067b6"
+  },
+  "grove/Maple-s.webp": {
+    "bytes": 358554,
+    "sha256": "0be3a906e1f6131e4f9ea11b7c6b6132dc3c96baccbbdb9ae90be1e51a53492f"
+  },
+  "grove/Maple.webp": {
+    "bytes": 1059370,
+    "sha256": "100b0555f0e025af2cc36c65692e07539a94bf93ea61a0fcde1c025c374d50ef"
+  },
+  "grove/Olive0-s.webp": {
+    "bytes": 343402,
+    "sha256": "e51ab2b55b9e36ba454ecb62aba9dd5210f7c8a5dcc912ed90befbf3a733cf18"
+  },
+  "grove/Olive0.webp": {
+    "bytes": 909502,
+    "sha256": "89f087d222d458ae2c9e7edafde45da0630405bf3a26e79d421f68ec165fb13c"
+  },
+  "grove/trees.bin": {
+    "bytes": 2268704,
+    "sha256": "d09a0e19f0f26a1ae2f73220b59bd069e4fd481e28ecde6edb803c41ec43fa0f"
+  },
+  "grove/WindowTree1-s.webp": {
+    "bytes": 354542,
+    "sha256": "7ae6c597aa00e5088f339e526d0f2e65d713b46f0868914ab8c4597c5294a00c"
+  },
+  "grove/WindowTree1.webp": {
+    "bytes": 937776,
+    "sha256": "2868cab0d6585bb5bcd7041c62c149dacb7ce9ba51e40ecffc70457b5b09d1e3"
+  },
+  "site/campus-1.bin": {
+    "bytes": 1880494,
+    "sha256": "507e698dbcafb40ed312d424d438232f81bc1dcc05f00290d821ef16a73402e8"
+  },
+  "site/campus-10.bin": {
+    "bytes": 3218025,
+    "sha256": "9795492cc6cbf9fb0f473437f1e82c88a6616b46d083029e39aa37ae3766214e"
+  },
+  "site/campus-11.bin": {
+    "bytes": 3224328,
+    "sha256": "4685ece7ca8539aef5008890b854e709c8c215ff96920b67409a5136373cd44b"
+  },
+  "site/campus-12.bin": {
+    "bytes": 3187048,
+    "sha256": "a59f488807265879dcc26a39b72d893cac41fc92395ce377f013415f2cf80298"
+  },
+  "site/campus-13.bin": {
+    "bytes": 1483587,
+    "sha256": "9d9c9e9947ac20847ec685b7cb19ec90ff3cb1586f3078cd1b584c8f285490c4"
+  },
+  "site/campus-14.bin": {
+    "bytes": 3232608,
+    "sha256": "462dc10cea38d50690cf221be34e64c1488f88b90526208351567fbde4bafccd"
+  },
+  "site/campus-15.bin": {
+    "bytes": 1488691,
+    "sha256": "b8b0283fc93b14f20b59a97d87f250301a4337362aacf212410716b96a40338b"
+  },
+  "site/campus-2.bin": {
+    "bytes": 2731429,
+    "sha256": "abd979ec558fa10149b54f3a1aa32fa26e7e2c82f4bf7d1da6495c5cf382f470"
+  },
+  "site/campus-3.bin": {
+    "bytes": 2283834,
+    "sha256": "69cd1cc88b64c4f01d90292fc783bfafcaf844030d18d410f1db3c676528342d"
+  },
+  "site/campus-4.bin": {
+    "bytes": 3288698,
+    "sha256": "80b4996bf4cfeaf5a50d89d6018db29e77b7bce8ce617386d5e62af1288d9d7f"
+  },
+  "site/campus-5.bin": {
+    "bytes": 3235518,
+    "sha256": "0438e3c0b10e19261231fdb244c2867a745fef27660f61bfdd507d26570a560b"
+  },
+  "site/campus-6.bin": {
+    "bytes": 3259785,
+    "sha256": "99c313a416791a9e9610590dd5c98979e4b9a81910507b8997f29bb3d9dc8d24"
+  },
+  "site/campus-7.bin": {
+    "bytes": 3181607,
+    "sha256": "be53f3f1976323b9e69d2521278676cf20cc78e11f8393a1ac544590f1f63a42"
+  },
+  "site/campus-8.bin": {
+    "bytes": 3273234,
+    "sha256": "376e1f9fc5eb8385085fca6d1a80d4f487b5043378db45360a6cdc26fc77b4a1"
+  },
+  "site/campus-9.bin": {
+    "bytes": 3219445,
+    "sha256": "a985ca3bf38f915dfcc9c1395cf8ce39e8a10d908185f3e993b972860128460c"
+  },
+  "site/details-Class-1.bin": {
+    "bytes": 794099,
+    "sha256": "a30aa887df019b81fd35b535e2e1cf86376e0c0901d3eb86441fc414ec7d6d45"
+  },
+  "site/details-Curtains-1.bin": {
+    "bytes": 752137,
+    "sha256": "1feca6437eb8f9f1a3cc2f4a2cb27161fe62c9f9951672c120d1f925a0323cd8"
+  },
+  "site/details-Desks-1.bin": {
+    "bytes": 732838,
+    "sha256": "93f5503048eefbdbe10e01784b1a9abe86c9b4bd12e175615522c532cbf93892"
+  },
+  "site/details-Dining-1.bin": {
+    "bytes": 1174633,
+    "sha256": "392f54ec82777595b447730408b18ceec96c22cf43bad72df360bae83fb0418a"
+  },
+  "site/details-Office-1.bin": {
+    "bytes": 370596,
+    "sha256": "201d3fca6fc9c0c56a3b41e61e8a7d04d509c196647ace3dedb7340014b8b069"
+  },
+  "site/details-PC-1.bin": {
+    "bytes": 115185,
+    "sha256": "a43cde3c54969bdaf7d168ff01e742d1dddc853c648c4e0d4e2a969c660116b0"
+  },
+  "site/details-Plants-1.bin": {
+    "bytes": 164183,
+    "sha256": "7eaba3264320e9d474aedc1006b4b4718c262fc682bfb0bda9cf8d123de90f9c"
+  },
+  "site/details-Props-1.bin": {
+    "bytes": 260337,
+    "sha256": "2c98f17c16153049d4ff5af5b20ad0b9b6a172392251e1d4a294090c1b5944ae"
+  },
+  "site/details-Rim-1.bin": {
+    "bytes": 197548,
+    "sha256": "2d8028831b855cf38aba8c15ab5f74698c6a571599f97920aba4ea755c21a6db"
+  },
+  "site/details-Study-1.bin": {
+    "bytes": 463844,
+    "sha256": "4f3427a0d6710410211c06d36291bd1913a6f92e78eec853f53c4e96316f77db"
+  },
+  "site/details-Wugan-1.bin": {
+    "bytes": 1488548,
+    "sha256": "e1a1e875ee574171a24745ff7ddf253544d5ac2ba0149cbfbd9f392bf9b77f15"
+  },
+  "site/index.json": {
+    "bytes": 412431,
+    "sha256": "62f5fa1e9c92e075d299dd4d2baf8bd7587dd3c10abb033d6a73b1db9ccd5ebe"
+  },
+  "site/near-Campus-1.bin": {
+    "bytes": 2648524,
+    "sha256": "9c1874e027b5bbe512c2acedf77b884a8b8554f87ef8ad47e26592595d64b5d8"
+  },
+  "site/near-Campus-2.bin": {
+    "bytes": 3051869,
+    "sha256": "93df07e7af0d81103c2fba3900a9ead95a44d033d7bb717981519c45367e7b01"
+  },
+  "site/near-Campus-3.bin": {
+    "bytes": 3283943,
+    "sha256": "0cca69cb0cbf389814dce7b9c2329932ec232f1dc52d636a6af19c2d40aa4c2b"
+  },
+  "site/near-Campus-4.bin": {
+    "bytes": 3061331,
+    "sha256": "8a90a7028fbd6edf2f10a6f9a2eacd0bb66c065ce080de69e705418f45aacd79"
+  },
+  "site/near-Campus-5.bin": {
+    "bytes": 3269850,
+    "sha256": "1e0efa1499b7b85e9761db71feb82e3eb380fa0b33c2748a810e41d6a0700426"
+  },
+  "site/near-Campus-6.bin": {
+    "bytes": 3105380,
+    "sha256": "540c32c9cf77f0518cf4b232535d2b68d16f54e743d3ddc6901711dec497d1fe"
+  },
+  "site/near-Campus-7.bin": {
+    "bytes": 3143656,
+    "sha256": "b12fb003f0dfeec30069f03b3a7a447942753d7923d959172cc6a64803c16534"
+  },
+  "site/near-Campus-8.bin": {
+    "bytes": 2421832,
+    "sha256": "5fd943efae1605907d236d3b0ddf1e7a5c238a1124ee315940408ba5f588e2f7"
+  },
+  "site/near-Class-1.bin": {
+    "bytes": 1044078,
+    "sha256": "824388067eccb6b835c5251b0c87d081d03e65ac86addf1045671147bdfaddf9"
+  },
+  "site/near-Cliff-1.bin": {
+    "bytes": 3230725,
+    "sha256": "f7c0f1c367c30388605c99bb85f64b90ad50a07547765828001a5d8cbd777041"
+  },
+  "site/near-Cliff-2.bin": {
+    "bytes": 3019868,
+    "sha256": "7160a2334a5b1f443b2d080e41699b21a5b1dcd11bbf3d01818a720a66aa06ef"
+  },
+  "site/near-Cliff-3.bin": {
+    "bytes": 3274223,
+    "sha256": "7cb1600032bb764f7e94b836e72c4e9cb3d04350888b41e92f0f4498d7612063"
+  },
+  "site/near-Cliff-4.bin": {
+    "bytes": 3175671,
+    "sha256": "e54b985cf2d5596df0f1809f7b92975e518304aa13a098bcfcb05eb4be5726d4"
+  },
+  "site/near-Cliff-5.bin": {
+    "bytes": 2812964,
+    "sha256": "d77c394494f8ffee9dfa14a6e24cb577cbdfc8ffa9f721b2a92868012bef6521"
+  },
+  "site/near-Cliff-6.bin": {
+    "bytes": 1931877,
+    "sha256": "69ad38307f7699f151f76f378ffcdc863b9c2e61b17ad074b45ed15e46d3507a"
+  },
+  "site/near-Curtains-1.bin": {
+    "bytes": 2756555,
+    "sha256": "ce988a6208a3a2b8980a74aae68ee272a47f13b21fd62425fb8e9381758dc377"
+  },
+  "site/near-Desks-1.bin": {
+    "bytes": 3415133,
+    "sha256": "393cb0ba55db4f22aed6e8322225fedbebfae95451b13bb4056c7771881d69fa"
+  },
+  "site/near-Desks-2.bin": {
+    "bytes": 3159083,
+    "sha256": "1e63ee37de5733af52066bb73337071dd4e39c4cc8168d50ab31c29d79667c79"
+  },
+  "site/near-Desks-3.bin": {
+    "bytes": 1897113,
+    "sha256": "e46479e2179f686ebccbe6e6c5a319224233351041c6d7a68e9c9008c5c89644"
+  },
+  "site/near-Desks-4.bin": {
+    "bytes": 1582874,
+    "sha256": "9e4f41a1e6f8aa910726d6ab89aa26acfd9c5fcbdb472127c0d0bbc194b1eaf8"
+  },
+  "site/near-Desks-5.bin": {
+    "bytes": 2645832,
+    "sha256": "910b71e83e07d86da8426bc3047879e223fc74f591d241a9da3f7baa4bc206d7"
+  },
+  "site/near-Desks-6.bin": {
+    "bytes": 2518725,
+    "sha256": "1078222fe347dcacf6ef11b1b9810ed7027f1127a1b4f85c08a605da216e3faa"
+  },
+  "site/near-Dining-1.bin": {
+    "bytes": 3124661,
+    "sha256": "fe48a8e8aa4a14813fc9e42f2cde15003caf647ddda2c83e206c88324045b549"
+  },
+  "site/near-Dining-2.bin": {
+    "bytes": 1275331,
+    "sha256": "3aa0cf63aa22067a08a7c262c50c36151364df9e8675159e4d432560b04f282a"
+  },
+  "site/near-Facades-1.bin": {
+    "bytes": 3275796,
+    "sha256": "1f48fda6a16695aaf3f17d54412a4644627add7c48727d32fa4d3f5b3a9f62b2"
+  },
+  "site/near-Facades-2.bin": {
+    "bytes": 3255349,
+    "sha256": "cc7321ccac1c6d320e485181add4b667b3617f23003749bee7cc99066284b044"
+  },
+  "site/near-Facades-3.bin": {
+    "bytes": 2939343,
+    "sha256": "6c6269a78e42fee655b248f4df256a133076ff8523f92b14f3bbe74ed2bb4e40"
+  },
+  "site/near-Facades-4.bin": {
+    "bytes": 3122862,
+    "sha256": "232df3b5f8984605f1d405930a47e91ad943be1e409cad1741e19ada66e4a4f7"
+  },
+  "site/near-Landscape-1.bin": {
+    "bytes": 2325781,
+    "sha256": "a7b0912a02bae822161a6de18d42e373591c8176a08d365d1c301934eb23f194"
+  },
+  "site/near-Landscape-2.bin": {
+    "bytes": 3173908,
+    "sha256": "d3a693d881c31fad37cbf620649950caa2bef67fdb694f3e2720e3a4fe76c614"
+  },
+  "site/near-Landscape-3.bin": {
+    "bytes": 1266433,
+    "sha256": "82ac4fcc48a3fef7168debc9fa897a52aac79e1c7c0d2a3b1d37b2735c099163"
+  },
+  "site/near-Office-1.bin": {
+    "bytes": 1150338,
+    "sha256": "bdd5fef375933cb7426a1510cbbbcb436fcf96777c5c522fb5e50129ade50e90"
+  },
+  "site/near-PC-1.bin": {
+    "bytes": 320965,
+    "sha256": "a6228efe7ecf7e13e5fd2c89a3b4463c1019b85cc822d8f1d7c8f09b41a2e04c"
+  },
+  "site/near-Plants-1.bin": {
+    "bytes": 1083111,
+    "sha256": "c4212a24d2c2098c1b412942adb094c4101139da49fca8365b4ce3a5dc8c1c08"
+  },
+  "site/near-Props-1.bin": {
+    "bytes": 852750,
+    "sha256": "519409f68f917a250b88547dadb735ed948de5105a976096ea4a80903613030f"
+  },
+  "site/near-Rim-1.bin": {
+    "bytes": 1557676,
+    "sha256": "f2ef7ac904eb3bcd89f7454567ca1eb9bc2cb0060fb817db2c06e61c678c6d59"
+  },
+  "site/near-Small-1.bin": {
+    "bytes": 2240541,
+    "sha256": "eed80174a58fd5884c9bf73ab821ee0ad5fa6c7487eff775a2e1f4ea49a5db31"
+  },
+  "site/near-South-1.bin": {
+    "bytes": 3011627,
+    "sha256": "bf242a417678092f6106cfe8e83ea60326cea2c305fb4b4c82b058761aba6996"
+  },
+  "site/near-Study-1.bin": {
+    "bytes": 1214185,
+    "sha256": "f1e703426dd3474e8ca8a26a14ade80fbc21c86af1d83f809354cf8774534096"
+  },
+  "site/near-Wugan-1.bin": {
+    "bytes": 2011894,
+    "sha256": "8b6ccb6b934a9feb85a1b82d450e7da81a752acdef46b2c2589ae67dc495879a"
+  },
+  "site/near-Wugan-2.bin": {
+    "bytes": 2642579,
+    "sha256": "ead14c492c16951e81c0f50a29821eca77dc97de88781b0bb7bb50179a6dce32"
+  },
+  "site/near-Wugan-3.bin": {
+    "bytes": 1004625,
+    "sha256": "e315beca31ee6c2215b4f856fa19e9311184bb82f00f2900577e42d927f20a31"
+  },
+  "sky/dusk.webp": {
+    "bytes": 48634,
+    "sha256": "e9c14f132e51b9324a61acd7705e9019a2f95365aa2aed0b2ede006f7d119933"
+  },
+  "sky/fair.webp": {
+    "bytes": 234064,
+    "sha256": "331668c8232818d566e7aeed98e811ac7854760feedf7b76df0f8ecc0a3faf11"
+  },
+  "sky/front.webp": {
+    "bytes": 22660,
+    "sha256": "c7a5604c8425ee28e5cadeef843af0cdaa897e9b1d894ffac2b0e527b417e9eb"
+  },
+  "sky/grey.webp": {
+    "bytes": 31430,
+    "sha256": "6b8871ee2216a525b79a9e1c6c1bef6de473acf2f03a4fc6777c3e560c3ebf7b"
+  },
+  "sky/roofs.bin": {
+    "bytes": 168215,
+    "sha256": "41d7a876e5e91562e3fe70d39642c6fe54b4cf5ae63d2bc4e1aed36dc6baf2e3"
+  },
+  "sky/sea.bin": {
+    "bytes": 1273861,
+    "sha256": "5ff455db92b6b2893117ec14a663ec5cee1f657fc8770aad1613cb5e15dc8f30"
+  },
+  "sound/Courtyard.mp3": {
+    "bytes": 378669,
+    "sha256": "ca1ab3c62d3b66dc0681bc330dcc28212d3f7b0b5d990341a61528697a5ac633"
+  },
+  "sound/Fans.mp3": {
+    "bytes": 254253,
+    "sha256": "eefea4c4c92880c2074603437ccece6b1133f68332b047f72a19ed5ab390c225"
+  },
+  "sound/Trees.mp3": {
+    "bytes": 352941,
+    "sha256": "a481c69f365dc11ee56ea400b5c14a4d46afdc836d5af753952a4ef34e716178"
+  },
+  "walk/columns.bin": {
+    "bytes": 10599720,
+    "sha256": "c69e59cec3621c8a4ceba037597735104b981959635c6feb2fc5399a1de8b1e6"
+  }
+}
