@@ -9,7 +9,7 @@
 <link rel="icon" href="seal.svg">
 <link rel="stylesheet" href="type.css">
 <link rel="stylesheet" href="screen.css">
-<script defer src="campus.js"></script>
+
 </head>
 <body class="boot" data-mode="orbit">
 <main id="campus" aria-label="四川省邻水中学老校区三维漫游">
@@ -136,5 +136,127 @@
   </div>
   <noscript>请开启浏览器的 JavaScript 和硬件加速后打开校园。</noscript>
 </main>
+<script>(()=>{function j(e){let t=e.getContext("webgl2",{alpha:!1,antialias:!1,depth:!1,powerPreference:"low-power"});if(!t)throw Error("WebGL 2 unavailable");let a=t.createProgram(),n=[[t.VERTEX_SHADER,`#version 300 es
+out vec2 point;void main(){point=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);gl_Position=vec4(point,0.,1.);}`],[t.FRAGMENT_SHADER,`#version 300 es
+precision highp float;in vec2 point;uniform sampler2D image;uniform vec4 view;uniform float bias;out vec4 outColor;
+void main(){vec3 p=normalize(vec3(point*view.xy,1.));float up=cos(view.w)*p.y+sin(view.w)*p.z;float front=cos(view.w)*p.z-sin(view.w)*p.y;vec2 a=vec2(.5*(atan(p.x,front)+view.z),-asin(clamp(up,-1.,1.)));vec2 uv=.5+atan(sin(a),bias*cos(a))*.3183098862;outColor=texture(image,uv);}`]];for(let[r,s]of n){let l=t.createShader(r);if(t.shaderSource(l,s),t.compileShader(l),!t.getShaderParameter(l,t.COMPILE_STATUS))throw Error(t.getShaderInfoLog(l));t.attachShader(a,l),t.deleteShader(l)}if(t.linkProgram(a),!t.getProgramParameter(a,t.LINK_STATUS))throw Error(t.getProgramInfoLog(a));t.useProgram(a);let i=t.getUniformLocation(a,"view"),_=t.createTexture();t.bindTexture(t.TEXTURE_2D,_),t.texParameteri(t.TEXTURE_2D,t.TEXTURE_MIN_FILTER,t.LINEAR_MIPMAP_LINEAR),t.texParameteri(t.TEXTURE_2D,t.TEXTURE_MAG_FILTER,t.LINEAR),t.texParameteri(t.TEXTURE_2D,t.TEXTURE_WRAP_T,t.CLAMP_TO_EDGE);let w=(r,s,l)=>Math.min(l,Math.max(s,r)),y=0,f=0,m=1,I=!1,T=!1,c=null;function P(){if(!I)return;let r=innerWidth,s=innerHeight,l=Math.min(devicePixelRatio,1.5,Math.sqrt(22e5/(r*s))),L=Math.round(r*l),C=Math.round(s*l);(e.width!==L||e.height!==C)&&(e.width=L,e.height=C),t.viewport(0,0,L,C);let M=r/s,H=(T?w(.64/M,.31,1.31):w(1.065/M,.51,1.02))*m;t.uniform1f(t.getUniformLocation(a,"bias"),T?.31:.595),t.uniform4f(i,H*M,H,y,f),t.drawArrays(t.TRIANGLES,0,3)}function X(r,s){y+=r,f=w(f+s,-1.54,1.54),P()}function O(r){y=0,f=r,m=1,P()}let B=new AbortController,b={signal:B.signal};return window.addEventListener("resize",P,b),e.addEventListener("pointerdown",r=>{!r.isPrimary||r.button!==0||(c={x:r.clientX,y:r.clientY,id:r.pointerId},e.setPointerCapture(r.pointerId))},b),e.addEventListener("pointermove",r=>{if(r.pointerId!==c?.id)return;let s=m*(T?.85:1.65)/Math.min(1100,Math.max(390,innerWidth));X((c.x-r.clientX)*s,(r.clientY-c.y)*s),c.x=r.clientX,c.y=r.clientY},b),e.addEventListener("lostpointercapture",()=>{c=null},b),e.addEventListener("wheel",r=>{r.preventDefault(),m=w(m*Math.exp(r.deltaY*.001),.54,1.62),P()},{...b,passive:!1}),{turn:X,reset:O,update(r,s,l){if(t.bindTexture(t.TEXTURE_2D,_),t.texImage2D(t.TEXTURE_2D,0,t.RGB,t.RGB,t.UNSIGNED_BYTE,r),t.generateMipmap(t.TEXTURE_2D),t.getError())throw Error("Panorama texture unavailable");T=s,I=!0,O(l)},orientation:()=>({yaw:y,pitch:f}),dispose(){B.abort(),I=!1,t.deleteTexture(_),t.deleteProgram(a),t.getExtension("WEBGL_lose_context")?.loseContext()}}}var W=`#loading.tour{
+  --side:max(var(--margin),env(safe-area-inset-left),env(safe-area-inset-right));
+  --glow:0 1px 7px #1023266b;
+  padding:0 var(--side) var(--bottom);isolation:isolate;
+}
+.tour>.signature,.tour.panoramaOnly .loadMeter,.tour.panoramaOnly .loadText{display:none}
+#tourPhoto,.tourShade{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+#tourPhoto{touch-action:none;cursor:grab;opacity:0;transition:opacity .32s}
+#tourPhoto.ready{opacity:1}
+#tourPhoto:active{cursor:grabbing}
+#tourPhoto.switching{filter:brightness(.74)}
+.tourShade{background:linear-gradient(#0a24285e,transparent 22%,transparent 68%,#0922248c 90%,#092326bb);z-index:-1;pointer-events:none}
+.tourTop,.tourBar,.tourInfo,.tourNav,.school,.tourCredit,.sheetTop{display:flex;align-items:center}
+.tourTop{position:absolute;left:var(--side);right:var(--side);top:var(--top);justify-content:space-between;pointer-events:none}
+.tourTop button{pointer-events:auto}
+.school{gap:12px;text-shadow:var(--glow);color:#fffefa}
+.school img{height:48px;filter:drop-shadow(0 2px 5px #10212133)}
+.school span{display:grid;gap:5px}
+.school b{font:700 28px/1.1 var(--serif);letter-spacing:.12em}
+.school small{font-size:11px;letter-spacing:.13em}
+#begin3d{padding:0 17px;height:46px;color:#fff;letter-spacing:.04em;border-radius:12px;background:#a23926;box-shadow:var(--shade);border:1px solid #ffe9cf55}
+#begin3d:hover{background:#b6452f}
+.tourBar{position:absolute;bottom:var(--bottom);left:50%;transform:translateX(-50%);flex-direction:column;gap:12px}
+.tourInfo{gap:8px;font-size:12px;letter-spacing:.05em;text-shadow:var(--glow);white-space:nowrap}
+body:has(#tourSheet:not([hidden])) .tourInfo{visibility:hidden}
+.tourInfo i.ph{font-size:17px}
+.tourInfo .vline{height:12px;margin:0 2px}
+#tourHint{text-shadow:var(--glow)}
+.tourNav{padding:5px;color:var(--ink);border-radius:15px;box-shadow:var(--shade);gap:3px;background:var(--paper);border:1px solid #fff8}
+.tourNav button{height:48px;min-width:42px;border-radius:10px}
+.tourNav button:hover,.tourNav button[aria-expanded=true],#tourGrid button:hover,.sheetTop button:hover{background:#eaece4}
+#tourBack i{transform:rotate(180deg)}
+#tourPicker{padding:0 12px;gap:12px;text-align:left}
+#tourPicker span{min-width:125px;display:grid;gap:2px}
+#tourPicker i:first-child{font-size:24px;color:var(--brick)}
+#tourTitle{font-size:14px;font-weight:560}
+#tourIndex{font:500 12px/1.1 Numbers,var(--sans);letter-spacing:.11em;color:#526763}
+#tourPicker[aria-expanded=true] .ph-caret-up{transform:rotate(180deg)}
+.tourCredit{position:absolute;right:var(--side);bottom:calc(var(--bottom) + 10px);gap:13px;font-size:12px;text-shadow:var(--glow)}
+.tourCredit a{text-decoration:none;padding:8px 0;display:flex;align-items:center;gap:4px}
+.tourCredit a:hover,#tourHint:hover{text-decoration:underline;text-underline-offset:4px}
+.tour .loadMeter,.tour .loadText{width:clamp(185px,23vw,320px)}
+.tour .loadMeter{margin:0 0 10px}
+.tour .loadText{margin:0 0 12px;text-shadow:var(--glow);letter-spacing:.04em}
+.tour #failure:not([hidden]){position:absolute;top:calc(var(--top) + 50px);left:var(--side);max-width:calc(100% - 2 * var(--side));padding:10px 14px}
+.tour #retry:not([hidden]){position:absolute;top:calc(var(--top) + 135px);left:var(--side)}
+#tourSheet{position:absolute;bottom:calc(var(--bottom) + 78px);left:50%;transform:translateX(-50%);color:var(--ink);width:min(710px,calc(100% - 2 * var(--side)));max-height:calc(100% - var(--top) - var(--bottom) - 83px);background:var(--paper);padding:20px;border-radius:20px;box-shadow:0 12px 65px #071b2255;display:flex;flex-direction:column}
+.sheetTop{justify-content:space-between;margin-bottom:12px}
+.sheetTop h2{font-size:21px}
+.sheetTop button{width:36px;height:36px;border-radius:50%;background:#ebeee8}
+#tourGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;overflow:auto;min-height:0;overscroll-behavior:contain;padding:3px}
+#tourGrid button{border-radius:10px;flex-direction:column;padding:4px 4px 9px;gap:8px;letter-spacing:.02em;font-size:12px}
+#tourGrid button:focus-visible{outline-offset:0}
+#tourGrid button[aria-current=true]{background:var(--ink);color:white}
+#tourGrid img{width:100%;height:auto;aspect-ratio:1.77;object-fit:cover;border-radius:7px}
+@media(max-width:960px){
+  .tourCredit{display:none}
+  .tour .loadText,.tour .loadMeter{position:absolute;right:var(--side);margin:0;width:clamp(170px,30vw,240px)}
+  .tour .loadText{top:calc(var(--top) + 16px);font-size:12px}
+  .tour .loadMeter{top:calc(var(--top) + 44px)}
+  .tour .loadText,.tourTop .school{text-shadow:0 1px 4px #061d21ab}
+  .tourShade{background:linear-gradient(#132c30ab,transparent 28%,transparent 68%,#092224a8)}
+}
+@media(max-width:650px),(max-height:540px){
+  .school img{height:36px}
+  .school b{font-size:21px}
+  .school small{display:none}
+  .school{gap:9px}
+  #begin3d{height:38px;padding:0 12px;font-size:13px}
+  #tourGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #tourSheet{padding:12px;bottom:calc(var(--bottom) + 66px);max-height:calc(100% - var(--top) - var(--bottom) - 68px)}
+  .sheetTop{margin-bottom:6px}
+  .sheetTop h2{font-size:18px}
+  .tourNav button{height:41px;min-width:38px}
+  #tourPicker{gap:9px;padding:0 9px}
+  .tourBar{gap:8px}
+  .tour .loadText{top:calc(var(--top) + 5px)}
+  .tour .loadMeter{top:calc(var(--top) + 32px)}
+}
+@media(max-width:519px){
+  #tourGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tour .loadText,.tour .loadMeter{width:46vw}
+  .tour .loadText{font-size:11px;gap:4px}
+  #tourPicker span{min-width:112px}
+  #tourTitle{font-size:13px}
+  #tourPicker i:first-child{font-size:21px}
+  #tourSheet{width:calc(100% - 24px)}
+}
+@media(max-width:340px){
+  .school img{height:28px}
+  .school b{font-size:18px}
+  .tourNav{gap:0}
+  #tourPicker{gap:5px;padding:0 6px}
+}
+`;var Y=`<canvas id="tourPhoto" data-tour aria-label="校园全景，拖动或使用方向键环顾，双击回正"></canvas>
+<div class="tourShade" data-tour></div>
+<div class="tourTop" data-tour>
+  <div class="school"><img src="seal.svg" alt=""><span><b>邻中一日</b><small>四川省邻水中学 · 老校区</small></span></div>
+  <button id="begin3d"><i class="ph ph-person-simple-walk"></i>进入 3D 漫游<i class="ph ph-arrow-right sm"></i></button>
+</div>
+<div class="tourBar" data-tour>
+  <div class="tourInfo"><i class="ph ph-globe-hemisphere-east"></i>全景预览<span class="vline"></span><button type="button" id="tourHint"></button></div>
+  <nav class="tourNav" aria-label="选择漫游起点">
+    <button id="tourBack" aria-label="上一处"><i class="ph ph-caret-right"></i></button>
+    <button id="tourPicker" aria-expanded="false" aria-controls="tourSheet" title="选择漫游起点">
+      <i class="ph ph-map-trifold"></i><span><small id="tourIndex"></small><b id="tourTitle" aria-live="polite"></b></span><i class="ph ph-caret-up sm"></i>
+    </button>
+    <button id="tourNext" aria-label="下一处"><i class="ph ph-caret-right"></i></button>
+  </nav>
+</div>
+<section id="tourSheet" data-tour aria-label="选择漫游起点" hidden>
+  <div class="sheetTop"><h2>选择漫游起点</h2><button id="tourClose" aria-label="收起起点列表"><i class="ph ph-x"></i></button></div>
+  <div id="tourGrid"></div>
+</section>
+<div class="tourCredit" data-tour>
+ <a href="credits/index.html" target="_blank" rel="noopener">制作与署名</a><span class="vline"></span><a href="https://github.com/l1280776919/Linshui-Campus-Web/releases/latest" target="_blank" rel="noopener">离线下载 <i class="ph ph-arrow-up-right sm"></i></a>
+</div>
+`;var K={Classroom:{label:"启文楼 · 三楼后排",group:"启文楼",pose:[-7685,-15403,1685,-2,-165.218,0]},Qiwen:{label:"启文楼 · 教室过道",group:"启文楼",pose:[-7692,-15618,1685,-2,-180,0]},North:{label:"北廊 · 花池旁",group:"北廊",pose:[-11038,-16597,879,1.15,-1.807,0]},Xiushen:{label:"修身楼 · 数学教室",group:"修身楼",pose:[-1381,-15618,1685,-2,-180,0]},Gezhi:{label:"格致楼 · 三楼教室",group:"格致楼",pose:[-9081,-12364,1199,-2,-180,0]},Office:{label:"格致楼 · 西侧办公室",group:"办公室",pose:[-12385,-12280,1199,-6,-238.728,0]},Wusi:{label:"五四楼 · 地理教室",group:"五四楼",pose:[-7779,-6876,1285,-2,-180,0]},Wugan:{label:"吴幹楼 · 入口",group:"吴幹楼",pose:[-1610,-10935,195,3,-90,0]},Computer:{label:"吴幹楼 · 机房",group:"吴幹楼",pose:[-1082,-13227,982,-1,-180,0]},Canteen:{label:"悯农邨 · 门前",group:"悯农邨",pose:[-14381,-155,479,8,80.26,0]},Dining:{label:"悯农邨 · 餐厅",group:"悯农邨",pose:[-13969,1222,479,-2,139.32,0]},Island:{label:"东门 · 进校长坡",group:"东门",pose:[16400,-2466,136,3,175.236,0]},MainGate:{label:"行政楼 · 白色校门",group:"白色校门",pose:[-15e3,-17100,488,4,90,0]},Stand:{label:"运动场 · 南看台",group:"南看台",pose:[-200,3550,130,6,90,0]},West:{label:"运动场 · 西阶",group:"西阶",pose:[-8608,412,130,5,180,0]},Junction:{label:"格致楼前 · 路口",group:"路口与两院",pose:[-5900,-11164,478,351,-14,0]},Yard:{label:"五四楼前 · 往两院",group:"路口与两院",pose:[-5500,-9915,477,-4,0,0]},Northeast:{label:"东院 · 长阶下",group:"东院",pose:[2700,-10095,206,3,0,0]},EastLane:{label:"东院 · 楼后小路",group:"楼后小路",pose:[7445,-13940,479,2,91,0]},Parking:{label:"东门 · 停车场支路",group:"停车场",pose:[11150,-2440,475,356,-69,0]}};var o=e=>document.getElementById(e),h={orbit:{label:"云海 · 校园全景"},...K},g=Object.keys(h),N=new URLSearchParams(location.search),V=N.get("place")||location.hash.slice(1),tt=Object.hasOwn(h,V)?V:"orbit",U=N.get("tour")==="1",x=o("loading"),A=[],d=tt,p,z=!1,F=!1,v,u=!1,R=!1,k=0,$=new AbortController,et={signal:$.signal};function D(){if(R)return;if(R=!0,U&&/^https?:$/.test(location.protocol)){let t=new URL(location.href);t.searchParams.delete("tour");try{history.replaceState(null,"",t)}catch{}}o("begin3d")&&(o("begin3d").hidden=!0),x.classList.remove("panoramaOnly");let e=document.createElement("script");e.src="campus.js?v=8c6844a8e7d6",e.onerror=()=>{R=!1,o("begin3d")&&(o("begin3d").hidden=!1),o("task").textContent="3D 暂未载入，请重试",o("begin3d")&&(o("begin3d").textContent="重新载入 3D")},document.head.appendChild(e)}function E(e){if(o("tourSheet").hidden=!e,o("tourPicker").setAttribute("aria-expanded",String(e)),e){let t=o("tourSheet").querySelector('[aria-current="true"]');t.scrollIntoView({block:"nearest"}),t.focus({preventScroll:!0})}}var G=e=>{if(e==="orbit")return 1.313-Math.PI/2;let t=h[e].pose[3];return(t>180?t-360:t)*Math.PI/180};async function S(e,t=!1){if(u||!Object.hasOwn(h,e))return;let a=++k;if(d=e,t){z=!0,F=!0;let i=new URL(location.href);i.searchParams.delete("view"),e==="orbit"?i.searchParams.delete("place"):i.searchParams.set("place",e),i.hash="";try{history.replaceState(null,"",i)}catch{}}for(let i of o("tourGrid").children)i.setAttribute("aria-current",String(i.dataset.panorama===e));E(!1),o("tourTitle").textContent=h[e].label,o("tourIndex").textContent=String(g.indexOf(e)+1).padStart(2,"0")+" / "+g.length,o("tourHint").textContent="正在打开全景",o("tourPhoto").classList.add("switching");let n=new Image;n.fetchPriority="high",n.src="views/"+e+".webp";try{if(await n.decode(),u||a!==k)return;p||(p=j(o("tourPhoto"))),p.update(n,e==="orbit",G(e)),v=e,o("tourPhoto").classList.add("ready"),o("tourHint").textContent="拖动环顾 · 双击回正"}catch{if(u||a!==k)return;v=null,o("tourPhoto").classList.remove("ready"),o("tourHint").textContent="全景未载入 · 点击重试"}finally{!u&&a===k&&o("tourPhoto").classList.remove("switching")}}function q(e){S(g[(g.indexOf(d)+e+g.length)%g.length],!0)}function ot(){u||(u=!0,$.abort(),setTimeout(()=>{p?.dispose(),p=null;for(let e of x.querySelectorAll("[data-tour]"))e.remove();x.classList.remove("tour"),delete window.__campusTour;for(let e of A)e().catch(()=>{});A.length=0},660))}function rt(){let e=document.createElement("style");e.textContent=W,document.head.appendChild(e),x.insertAdjacentHTML("beforeend",Y),x.classList.add("tour"),x.classList.toggle("panoramaOnly",U),o("begin3d").onclick=D,o("tourBack").onclick=()=>q(-1),o("tourNext").onclick=()=>q(1),o("tourPicker").onclick=()=>E(o("tourSheet").hidden),o("tourClose").onclick=()=>{E(!1),o("tourPicker").focus()},o("tourPhoto").ondblclick=()=>p?.reset(G(d)),o("tourPhoto").onpointerdown=()=>{o("tourSheet").hidden||E(!1)},o("tourHint").onclick=()=>v===d?p?.reset(G(d)):S(d);for(let[t,a]of Object.entries(h)){let n=document.createElement("button");n.type="button",n.dataset.panorama=t;let i=new Image;i.loading="lazy",i.fetchPriority="high",i.alt="",i.src="places/"+t+".webp",n.append(i,a.label),n.onclick=()=>{S(t,!0),o("tourPicker").focus({preventScroll:!0})},o("tourGrid").append(n)}window.addEventListener("keydown",t=>{if(!(u||t.ctrlKey||t.metaKey||t.altKey)){if(t.key==="Escape"&&!o("tourSheet").hidden){o("tourClose").click();return}o("tourSheet").hidden&&["ArrowRight","ArrowLeft","ArrowDown","ArrowUp"].includes(t.key)&&(t.preventDefault(),p?.turn({ArrowLeft:-.09,ArrowRight:.09}[t.key]||0,{ArrowUp:.09,ArrowDown:-.09}[t.key]||0))}},et),S(d),window.__campusTour={upgrade:t=>A.push(t),apply(t){if(z&&(d==="orbit"?t.mode("orbit"):t.visit(d),z=!1),(!N.has("view")||F)&&v===t.s.stop&&t.s.mode==="walk"&&p){let a=p.orientation(),n=-Math.PI/2-h[v].pose[4]*Math.PI/180;t.camera.rotation.set(a.pitch,n-a.yaw,0,"YXZ")}},finish:ot}}if(location.protocol==="http:"||location.protocol==="https:"){try{rt()}catch(e){console.warn("Preview unavailable",e)}(!U||!window.__campusTour)&&D()}else D();})();
+</script>
 </body>
 </html>

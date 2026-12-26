@@ -41,6 +41,7 @@ for(const dir of ['public','credits']) {
 if(!process.argv.includes('--packs')){
  await build({
    entryPoints:[join(root,'src/main.js')],outfile:join(dist,'campus.js'),
+   define:{__PAGES__:'false'},
    bundle:true,format:'iife',platform:'browser',minify:true,legalComments:'eof',
    target:['chrome113','firefox115','safari17'],charset:'utf8'
  })

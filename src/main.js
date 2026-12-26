@@ -317,8 +317,12 @@ async function open(){
   const settings=config()
   if(!window.WebAssembly||!window.DecompressionStream||!window.createImageBitmap)throw Error('当前浏览器不支持本地资源解码，请使用新版 Edge、Chrome 或 Firefox。')
   progress(4,'正在载入校园')
+  let shown=4
   report(n=>{
-    const value=Math.min(91,4+87*n/(settings.quality==='high'?62e6:57e6))
+    const expected=__PAGES__ && window.__campusTour
+      ? (settings.quality==='high'?__HIGH_BYTES__:__LOW_BYTES__)
+      : (settings.quality==='high'?62e6:57e6)
+    const value=shown=Math.max(shown,Math.min(91,4+87*n/expected))
     progress(value,value<29?'正在载入校园':value<69?'铺设道路与绿荫':'正在还原楼宇与教室')
   })
   world=await createWorld(canvas,settings,fail)
@@ -330,6 +334,7 @@ async function open(){
     if(Object.hasOwn(world.entries,id))go(id)
     else if(!id)go('orbit')
   })
+  if(__PAGES__)window.__campusTour?.apply(world)
   sound=ambience(world)
   movement=inputs(world,act,()=>Boolean(menu))
   setupPlaces(world.entries)
@@ -349,6 +354,11 @@ async function open(){
       world.draw(.016)
       await tick()
     }
+  }
+  if(__PAGES__ && window.__campusTour){
+    window.__campusTour.apply(world)
+    showPlace()
+    window.__campusTour.finish()
   }
   progress(100,'校园已就绪')
   world.draw(.016)

@@ -1,4 +1,5 @@
 import * as THREE from 'three'
+import {startDownloads} from '../web/transport.js'
 
 // Browsers permit adjacent classic scripts from file:// even when fetch and
 // module imports are blocked. Each script carries one immutable, named asset.
@@ -29,6 +30,7 @@ function fromString(s) {
   for(let i=0;i<raw.length;i++)data[i]=raw.charCodeAt(i)
   return data
 }
+let remote
 export function bytes(name){
   if(waiting.has(name))return waiting.get(name).promise
   const job={called:false}
@@ -37,6 +39,11 @@ export function bytes(name){
     const embedded=document.getElementById('asset/'+name)
     if(embedded){
       queueMicrotask(()=>globalThis.__campusAsset(name,embedded.textContent,embedded.dataset.gzip==='true',Number(embedded.dataset.length)))
+      return
+    }
+    if(__PAGES__ && /^https?:$/.test(location.protocol)){
+      const get=remote??=startDownloads((n,key)=>notify(n,key))
+      get(name).then(args=>globalThis.__campusAsset(...args),reject)
       return
     }
     const s=document.createElement('script')
@@ -55,8 +62,13 @@ export async function json(name){
   return JSON.parse(new TextDecoder().decode(await bytes(name)))
 }
 export async function texture(name,options={}) {
-  const src=await bytes(name)
-  const bitmap=await createImageBitmap(new Blob([src],{type:'image/webp'}),{
+  let blob
+  if(__PAGES__ && name.startsWith('mips/')){
+    const response=await fetch(name,{signal:AbortSignal.timeout(45000),priority:'low'})
+    if(!response.ok)throw Error('Failed to fetch '+name)
+    blob=await response.blob()
+  }else blob=new Blob([await bytes(name)],{type:'image/webp'})
+  const bitmap=await createImageBitmap(blob,{
     imageOrientation:'none',colorSpaceConversion:'none',premultiplyAlpha:'none',...options
   })
   const tex=new THREE.Texture(bitmap)

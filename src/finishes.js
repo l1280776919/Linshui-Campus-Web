@@ -309,10 +309,29 @@ export async function finishes(roles,high){
   await Promise.all([
     ...Object.entries(maps).map(async([key,name])=>{
       if(!high && name==='normals')return
-      const t=await texture('finish/'+name+'.webp',high?{}:{resizeWidth:widths[name],resizeQuality:'high'})
-      if(['normals','mask','court'].includes(name))t.colorSpace=THREE.NoColorSpace
-      t.anisotropy=high?(key==='typeMap'?8:4):2
-      uniforms[key]=U(t)
+      const full=()=>texture('finish/'+name+'.webp',high?{}:{resizeWidth:widths[name],resizeQuality:'high'})
+      function configure(t){
+        if(['normals','mask','court'].includes(name))t.colorSpace=THREE.NoColorSpace
+        t.anisotropy=high?(key==='typeMap'?8:4):2
+        return t
+      }
+      if(__PAGES__ && window.__campusTour && name!=='court'){
+        let first
+        try{first=await texture('mips/'+name+'.webp')}catch{}
+        if(first){
+          uniforms[key]=U(configure(first))
+          // Keep the original high-resolution artwork. The smaller texture
+          // is already usable if the background transfer is interrupted.
+          if(high)window.__campusTour.upgrade(async()=>{
+            const next=configure(await full())
+            uniforms[key].value=next
+            first.dispose()
+            first.image.close()
+          })
+          return
+        }
+      }
+      uniforms[key]=U(configure(await full()))
     }),
     json('finish/materials.json').then(meta=>{uniforms.surfaceTable=U(table(roles,meta))}),
     bytes('finish/streets.bin').then(data=>{

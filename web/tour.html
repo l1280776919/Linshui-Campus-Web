@@ -1,0 +1,23 @@
+<canvas id="tourPhoto" data-tour aria-label="校园全景，拖动或使用方向键环顾，双击回正"></canvas>
+<div class="tourShade" data-tour></div>
+<div class="tourTop" data-tour>
+  <div class="school"><img src="seal.svg" alt=""><span><b>邻中一日</b><small>四川省邻水中学 · 老校区</small></span></div>
+  <button id="begin3d"><i class="ph ph-person-simple-walk"></i>进入 3D 漫游<i class="ph ph-arrow-right sm"></i></button>
+</div>
+<div class="tourBar" data-tour>
+  <div class="tourInfo"><i class="ph ph-globe-hemisphere-east"></i>全景预览<span class="vline"></span><button type="button" id="tourHint"></button></div>
+  <nav class="tourNav" aria-label="选择漫游起点">
+    <button id="tourBack" aria-label="上一处"><i class="ph ph-caret-right"></i></button>
+    <button id="tourPicker" aria-expanded="false" aria-controls="tourSheet" title="选择漫游起点">
+      <i class="ph ph-map-trifold"></i><span><small id="tourIndex"></small><b id="tourTitle" aria-live="polite"></b></span><i class="ph ph-caret-up sm"></i>
+    </button>
+    <button id="tourNext" aria-label="下一处"><i class="ph ph-caret-right"></i></button>
+  </nav>
+</div>
+<section id="tourSheet" data-tour aria-label="选择漫游起点" hidden>
+  <div class="sheetTop"><h2>选择漫游起点</h2><button id="tourClose" aria-label="收起起点列表"><i class="ph ph-x"></i></button></div>
+  <div id="tourGrid"></div>
+</section>
+<div class="tourCredit" data-tour>
+ <a href="credits/index.html" target="_blank" rel="noopener">制作与署名</a><span class="vline"></span><a href="https://github.com/l1280776919/Linshui-Campus-Web/releases/latest" target="_blank" rel="noopener">离线下载 <i class="ph ph-arrow-up-right sm"></i></a>
+</div>

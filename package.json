@@ -9,7 +9,8 @@
     "pages": "npm run build && node tools/pages.mjs",
     "portable": "npm run build && node tools/portable.mjs",
     "test": "npm run portable && node tests/smoke.mjs",
-    "test:scene": "node tools/unpack.mjs && node tests/sky.mjs && node tests/grove.mjs && node tests/walk.mjs"
+    "test:scene": "node tools/unpack.mjs && node tests/sky.mjs && node tests/grove.mjs && node tests/walk.mjs",
+    "test:pages": "npm run pages && node tests/pages.mjs"
   },
   "dependencies": {
     "three": "0.180.0"
